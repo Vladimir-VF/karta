@@ -1,0 +1,25 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Карта зростання бізнесу · fedorov.growth</title><meta name="robots" content="noindex">
+<meta property="og:title" content="🎁 Карта зростання бізнесу">
+<meta property="og:description" content="За 5 хвилин ШІ підкаже, де твій бізнес може втрачати клієнтів, і запропонує план дій на 30 днів">
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#eceef1;font:600 18px Inter,system-ui,sans-serif;color:#0a0a0b}</style>
+<script>
+(function(){
+var LINK='reels',SRC='instagram',MED='reels';
+var inq=new URLSearchParams(location.search),p=new URLSearchParams();
+p.set('utm_source',inq.get('utm_source')||SRC);p.set('utm_medium',inq.get('utm_medium')||MED);
+p.set('utm_campaign',inq.get('utm_campaign')||'karta');p.set('utm_content',inq.get('utm_content')||LINK);
+if(inq.get('utm_term'))p.set('utm_term',inq.get('utm_term'));
+['fbclid','gclid','ttclid'].forEach(function(k){if(inq.get(k))p.set(k,inq.get(k))});
+var dest=new URL((location.pathname.slice(-1)=='/'?'../':'./')+'?'+p.toString(),location.href).href;
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());
+gtag('config','G-P92X5YKVY9',{send_page_view:false,campaign_source:p.get('utm_source'),campaign_medium:p.get('utm_medium'),campaign_name:p.get('utm_campaign'),campaign_content:p.get('utm_content')});
+var done=false;function go(){if(done)return;done=true;location.replace(dest)}
+gtag('event','link_click',{link:LINK,event_category:'karta',transport_type:'beacon',event_callback:go});
+setTimeout(go,900);
+})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P92X5YKVY9"></script>
+<noscript><meta http-equiv="refresh" content="0;url=../?utm_source=instagram&utm_medium=reels&utm_campaign=karta&utm_content=reels"></noscript>
+</head><body>🎁 Відкриваю Карту…</body></html>
