@@ -58,8 +58,16 @@ section.sec{padding:46px 0 0}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 .pains{display:flex;flex-direction:column;gap:12px;margin-top:18px}
-.pain{display:flex;gap:16px;align-items:center;background:var(--card);color:#fff;border-radius:24px;padding:20px 22px;font-size:19px;line-height:1.25;font-weight:800;box-shadow:0 18px 40px rgba(0,0,0,.2)}
-.pain span{flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;font-size:20px}
+.pain{position:relative;overflow:hidden;display:flex;gap:18px;align-items:center;background:linear-gradient(135deg,#17171b,#0d0d10);color:#fff;border-radius:24px;padding:22px 24px;box-shadow:0 18px 40px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.06)}
+.pain:before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:var(--red)}
+.pt{position:relative;z-index:1;display:flex;flex-direction:column;gap:4px;min-width:0}
+.pt b{font-size:21px;line-height:1.2;font-weight:800}
+.pt em{font-style:normal;font-size:19px;line-height:1.25;font-weight:700;color:#ff8f73}
+.nw{white-space:nowrap}
+.pn{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-family:Unbounded,sans-serif;font-weight:900;font-size:64px;line-height:1;color:rgba(255,255,255,.06);pointer-events:none}
+@media (max-width:600px){.pain{gap:14px;padding:18px 18px 18px 20px}.px{width:40px;height:40px;border-radius:12px;font-size:17px}.pt b{font-size:19px}.pt em{font-size:16.5px}.pn{display:none}}
+@media (min-width:900px){.pain{padding:26px 28px}.pt b{font-size:23px}.pt em{font-size:20px}.pn{font-size:76px}}
+.px{flex:none;width:48px;height:48px;border-radius:14px;background:rgba(255,107,74,.14);border:1px solid rgba(255,107,74,.35);color:var(--red);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:20px;font-weight:800}
 .turn{margin-top:14px;background:var(--h);border-radius:26px;padding:22px 24px;box-shadow:0 18px 40px rgba(160,120,0,.25)}
 .turn b{display:block;font-family:Unbounded;font-weight:900;font-size:22px;text-transform:uppercase}
 .turn p{font-size:17px;line-height:1.45;font-weight:600;margin-top:8px}
@@ -267,7 +275,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 </div>
 <section class="sec rv"><div class="two">
  <div><span class="kick">Знайомо?</span><h2>Люди заходять і не пишуть</h2><p class="sub">Карта дивиться на твій бізнес очима клієнта і показує, що саме його зупиняє.</p></div>
- <div><div class="pains"><div class="pain"><span>✕</span>Постиш, а клієнтів не більшає</div><div class="pain"><span>✕</span>Не знаєш, чим сусід-конкурент кращий</div><div class="pain"><span>✕</span>Реклами немає або вона просто їсть гроші</div></div>
+ <div><div class="pains"><div class="pain"><i class="px">✕</i><div class="pt"><b>Постиш,</b><em>а клієнтів не більшає</em></div><span class="pn">01</span></div><div class="pain"><i class="px">✕</i><div class="pt"><b>Не знаєш, чим</b><em><span class="nw">сусід-конкурент</span> кращий</em></div><span class="pn">02</span></div><div class="pain"><i class="px">✕</i><div class="pt"><b>Реклами немає</b><em>або вона просто їсть гроші</em></div><span class="pn">03</span></div></div>
  <div class="turn"><b>Карта знаходить причину</b><p>Перевіряє твій профіль, Google Карти, відгуки і рекламу конкурентів. Дає конкретний план, а не загальні поради.</p></div></div>
 </div></section>
 
