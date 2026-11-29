@@ -46,7 +46,7 @@ box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -3px 0 rgba(0,0,0,.12) inset,0 1
 .btn.ok{background:linear-gradient(180deg,#a8f0c6,#7ee2a8 50%,#5bd08c);animation:none}.btn.ok:after{display:none}.btn.ok .ic{background:#0b3d22}
 .steps{margin-top:18px;display:flex;flex-direction:column;gap:10px}
 .s{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.4;color:#e4e4e7}
-.s i{flex:none;width:28px;height:28px;border-radius:50%;background:#26262c;color:var(--h);display:flex;align-items:center;justify-content:center;font-style:normal;font-family:Unbounded,sans-serif;font-size:13px}
+.s i{flex:none;width:28px;height:28px;border-radius:50%;background:#26262c;color:var(--h);display:flex;align-items:center;justify-content:center;font-style:normal;font-family:Inter,sans-serif;font-weight:800;font-size:14px}
 .s.on i{background:var(--h);color:var(--ink)}
 .ai{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
 .ai a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;font-weight:800;font-size:17px;padding:16px 10px;border-radius:16px;background:#1f1f24;border:1px solid #34343b;white-space:nowrap;transition:all .2s}
@@ -73,11 +73,11 @@ section.sec{padding:46px 0 0}
 .turn p{font-size:17px;line-height:1.45;font-weight:600;margin-top:8px}
 .flow{display:flex;flex-direction:column;gap:14px;margin-top:18px}
 .row{display:flex;gap:14px;align-items:flex-start}
-.st{flex:none;width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--h);font-family:Unbounded;font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center}
+.st{flex:none;width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--h);font-family:Inter,sans-serif;font-weight:800;font-size:21px;display:flex;align-items:center;justify-content:center}
 .bub{flex:1;border-radius:24px;padding:18px 20px;background:var(--card);color:#fff;box-shadow:0 18px 40px rgba(0,0,0,.2)}
-.bub b{font-size:19px;font-weight:800;display:block}.bub p{font-size:15px;line-height:1.45;color:#cfd0d3;margin-top:6px}
+.bub b{font-size:19px;font-weight:800;display:block;text-wrap:balance}.bub p{font-size:15px;line-height:1.45;color:#cfd0d3;margin-top:6px}
 .bub img{width:100%;border-radius:14px;display:block}
-.pchip{margin-top:12px;background:var(--h);color:var(--ink);font-weight:800;font-size:15px;padding:10px 14px;border-radius:14px;display:inline-block}
+.pchip{margin-top:12px;background:var(--h);color:var(--ink);padding:10px 14px;border-radius:14px;display:flex;align-items:center;gap:10px}.pchip i{font-style:normal;font-size:20px}.pchip span{display:flex;flex-direction:column;min-width:0}.pchip small{font-size:12px;font-weight:700;opacity:.7;line-height:1.2}.pchip b{font-size:15px;font-weight:800;line-height:1.25;white-space:nowrap;margin:0;color:var(--ink)}
 .typing{display:inline-flex;gap:5px;margin-top:10px}.typing i{width:8px;height:8px;border-radius:50%;background:var(--h);animation:ty 1.2s infinite}.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
 @keyframes ty{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
 .res{display:flex;gap:18px;align-items:center}
@@ -260,7 +260,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   <p class="lead in-3">За 5&nbsp;хвилин ШІ підкаже, де твій бізнес може втрачати клієнтів, і запропонує план дій на 30&nbsp;днів.</p>
   <div class="card hc in-4">
    <button class="btn cp" data-src="hero"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>один дотик, і готово</small></span></button>
-   <div class="steps"><div class="s s1"><i>1</i>Копіюєш промпт кнопкою вище</div><div class="s"><i>2</i>Вставляєш у ШІ разом зі скриншотом шапки свого інстаграму</div><div class="s"><i>3</i>Відповідаєш на 5 питань і отримуєш карту</div></div>
+   <div class="steps"><div class="s s1"><i>1</i>Копіюєш промпт кнопкою вище</div><div class="s"><i>2</i>Вставляєш у ШІ разом зі скриншотом шапки свого інстаграму</div><div class="s"><i>3</i>Відповідаєш на 5 питань і отримуєш&nbsp;карту</div></div>
    <div class="ai"><a href="https://chatgpt.com/" data-ev="open-chatgpt">ChatGPT ↗</a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude">Claude ↗</a></div>
   </div>
   <div class="shot-tip in-5"><b>📱</b><span>Потрібен лише скриншот шапки профілю: аватар, опис, закріплені пости. Реклама не обовʼязкова.</span></div>
@@ -279,11 +279,11 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
  <div class="turn"><b>Карта знаходить причину</b><p>Перевіряє твій профіль, Google Карти, відгуки і рекламу конкурентів. Дає конкретний план, а не загальні поради.</p></div></div>
 </div></section>
 
-<section class="sec rv"><span class="kick">Як це виглядає</span><h2>3 кроки</h2>
+<section class="sec rv"><span class="kick">Як це виглядає</span><h2>Три кроки</h2>
  <div class="flow two">
-  <div class="row"><div class="st">1</div><div class="bub"><img src="img/ig.jpg" alt="Скриншот профілю" loading="lazy"><div class="pchip">📋 Промпт «Карта зростання бізнесу»</div></div></div>
+  <div class="row"><div class="st">1</div><div class="bub"><img src="img/ig.jpg" alt="Скриншот профілю" loading="lazy"><div class="pchip"><i>📋</i><span><small>Промпт</small><b>Карта зростання бізнесу</b></span></div></div></div>
   <div>
-   <div class="row"><div class="st">2</div><div class="bub"><b>ШІ ставить 5 коротких питань</b><p>Що продаєш, хто клієнт, звідки приходять, чи є реклама, яка мета</p><div class="typing"><i></i><i></i><i></i></div></div></div>
+   <div class="row"><div class="st">2</div><div class="bub"><b>ШІ ставить 5 коротких питань</b><p>Що продаєш, хто клієнт, звідки приходять, чи є реклама, яка&nbsp;мета</p><div class="typing"><i></i><i></i><i></i></div></div></div>
    <div class="row" style="margin-top:14px"><div class="st">3</div><div class="bub"><div class="res"><div class="ring" style="--s:96px" data-v="50"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#2c2c33" stroke-width="9"/><circle class="arc" cx="50" cy="50" r="42" fill="none" stroke="#FFD25A" stroke-width="9" stroke-linecap="round"/></svg><div><b class="cnt" data-to="50">0</b><span>зі 100</span></div></div><div><b>Карта готова</b><p>Бал, конкуренти, план на 7 і 30 днів, готові тексти</p></div></div></div></div>
   </div>
  </div>
