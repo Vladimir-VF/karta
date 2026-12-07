@@ -193,8 +193,8 @@ h1 span{display:block}
  .fc{position:absolute;animation:fl1 6s ease-in-out infinite}
  .f1{--r:-3deg;left:0;top:10px;width:410px;z-index:2}
  .f2{--r:4deg;right:0;top:200px;width:270px;z-index:3;animation-delay:-1.5s}
- .f3{--r:2deg;left:30px;top:340px;width:320px;z-index:4;animation-delay:-3s}
- .f4{--r:-5deg;right:10px;top:440px;width:220px;z-index:5;animation-delay:-4.5s}
+ .f3{--r:2deg;left:16px;top:340px;width:300px;z-index:4;animation-delay:-3s}
+ .f4{--r:-5deg;right:0;top:450px;width:214px;z-index:5;animation-delay:-4.5s}
  .av{width:170px;height:170px}
 }
 @media (min-width:900px) and (max-width:1199px){.stack{height:520px}.f2,.f4{display:none}.f1{width:100%;max-width:400px;top:20px}.f3{width:300px;left:auto;right:0;top:290px}}
@@ -275,6 +275,23 @@ h1 span{background:linear-gradient(90deg,var(--ink) 0%,#5a4a12 40%,var(--ink) 80
 .dock .ai.big.two a b{margin-top:0;font-size:19px}
 .dock .ai.big.two a i.go{width:40px;height:40px;border-radius:12px}
 .dock .ai.big.two a i.go svg{width:20px;height:20px}
+
+/* typography pass */
+h1,h2,.lead,.sub,.s,.pt b,.pt em,.bub b,.bub p,.main,.ask span,.shot-tip span,.goal p,.fc small,.fc span,.zt,.cr,.ck span,.wph+div span,.fol span{text-wrap:balance}
+p,.bub p,.pt em{text-wrap:pretty}
+.goal b{font-size:clamp(34px,10vw,44px)}
+.goal p{flex:1;min-width:0}
+.chips{gap:10px;margin-top:18px}
+.chips span{font-size:15px;padding:11px 18px}
+@media (max-width:480px){.chips{display:grid;grid-template-columns:1fr 1fr}.chips span{text-align:center;padding:13px 8px;font-size:15px}}
+.btn.sm b{white-space:nowrap}
+.score .sh .v,.sh .v,.fc b{white-space:nowrap}
+.res{gap:14px}
+@media (max-width:430px){.res .ring{--s:76px}.sh .ring{--s:92px}.sh .v{font-size:26px}}
+.s{text-wrap:balance}
+
+.ring span{white-space:nowrap}
+@media (max-width:430px){.res{flex-direction:column;align-items:flex-start;gap:12px}.goal span{font-size:11px;letter-spacing:.8px}.fol span{font-size:13px}}
 </style><script>
 (function(){var u=new URL(location.href),s=u.searchParams.get('s');if(s&&!u.searchParams.get('utm_source')){var med={dm:'direct_message',bio:'bio',pdf:'qr',reels:'reels',stories:'stories'}[s]||'link';u.searchParams.set('utm_source','instagram');u.searchParams.set('utm_medium',med);u.searchParams.set('utm_campaign','karta');u.searchParams.set('utm_content',s);u.searchParams.delete('s');history.replaceState(null,'',u.toString())}})();
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-P92X5YKVY9');
@@ -291,17 +308,17 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   <p class="lead in-3">За 5&nbsp;хвилин ШІ підкаже, де твій бізнес може втрачати клієнтів, і запропонує план дій на 30&nbsp;днів.</p>
   <div class="card hc in-4">
    <div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div>
-   <div class="steps"><div class="s"><i>1</i>Тиснеш кнопку вище, промпт уже вставлений</div><div class="s"><i>2</i>Додаєш скриншот шапки свого інстаграму</div><div class="s"><i>3</i>Відповідаєш на 5 питань і отримуєш&nbsp;карту</div></div>
-   <button class="btn cp sm" data-src="hero"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат відкрився порожнім</small></span></button>
+   <div class="steps"><div class="s"><i>1</i>Тиснеш кнопку, промпт уже вставлений</div><div class="s"><i>2</i>Додаєш скриншот верху профілю</div><div class="s"><i>3</i>Відповідаєш на 5 питань і отримуєш&nbsp;карту</div></div>
+   <button class="btn cp sm" data-src="hero"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат порожній</small></span></button>
   </div>
-  <div class="shot-tip in-5"><b>📱</b><span>Потрібен лише скриншот шапки профілю: аватар, опис, закріплені пости. Реклама не обовʼязкова.</span></div>
+  <div class="shot-tip in-5"><b>📱</b><span>Потрібен лише скриншот верху профілю, де видно шапку, актуальне і перші пости. Реклама не&nbsp;обовʼязкова.</span></div>
   <div class="chips"><span>ChatGPT</span><span>Claude</span><span>або інший ШІ</span><span class="y">~5 хвилин</span></div>
  </div>
  <div class="stack" aria-hidden="true">
   <div class="fc f1"><div class="fl">Бал профілю</div><div class="frow"><div class="ring" style="--s:120px" data-v="50"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#2c2c33" stroke-width="9"/><circle class="arc" cx="50" cy="50" r="42" fill="none" stroke="#FFD25A" stroke-width="9" stroke-linecap="round"/></svg><div><b class="cnt" data-to="50">0</b><span>зі 100</span></div></div><div class="fz"><p>Шапка<i style="--w:60%"></i></p><p>Контент<i style="--w:60%"></i></p><p>Шлях до заявки<i class="g" style="--w:80%"></i></p><p>Репутація<i style="--w:50%"></i></p><p>Реклама<i class="r" style="--w:4%"></i></p></div></div></div>
   <div class="fc f2"><div class="fl">Ти і конкуренти</div><p class="me2"><b>Ти</b><span>★ 4,3 · 12 відгуків</span></p><p><b>Barberia</b><span>★ 4,9 · 33</span></p><p><b>Mane's Club</b><span>★ 4,8 · 88</span></p></div>
   <div class="fc f3"><div class="fl">План на 7 днів</div><p><i class="on"></i>Переписати шапку<em>15 хв</em></p><p><i class="on"></i>Прибрати вакансію<em>30 хв</em></p><p><i></i>QR на відгуки<em>30 хв</em></p></div>
-  <div class="fc f4"><span>Ціль через місяць</span><b>8 → 15</b><small>нових клієнтів на тиждень</small></div>
+  <div class="fc f4"><span>Ціль через місяць</span><b>8 → 15</b><small>нових&nbsp;клієнтів на&nbsp;тиждень</small></div>
  </div>
 </div>
 <section class="sec rv"><div class="two">
@@ -345,7 +362,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
     <div class="ck"><i></i><span>3 відео «до і після»</span><em>60 хв</em></div>
     <div class="ck"><i></i><span>Тестова реклама поруч</span><em>60 хв</em></div>
    </div>
-   <div class="goal"><b>8 → 15</b><p><span>Ціль через місяць</span>нових клієнтів на тиждень</p></div>
+   <div class="goal"><b>8 → 15</b><p><span>Ціль через місяць</span>нових&nbsp;клієнтів на&nbsp;тиждень</p></div>
   </div>
  </div>
 </section>
@@ -364,7 +381,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   </div>
  </div>
  <div>
-  <div class="card"><div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div><button class="btn cp sm" data-src="final"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат відкрився порожнім</small></span></button></div>
+  <div class="card"><div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div><button class="btn cp sm" data-src="final"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат порожній</small></span></button></div>
   <a class="fol" href="https://www.instagram.com/fedorov.growth/" target="_blank" rel="noopener" data-ev="follow"><div><b>@fedorov.growth</b><span>щотижня нові інструменти для бізнесу</span></div><em>Підписатися</em></a>
   <div class="ask"><b>Чекатиму на твій фідбек 🙌</b><span>Отримав карту? Скинь мені в директ свій бал або скрин, що ШІ знайшов. І буду вдячний за підписку, там далі ще більше корисного.</span><a href="https://ig.me/m/fedorov.growth" target="_blank" rel="noopener" data-ev="feedback">Написати в директ ↗</a></div>
   <a class="pdf" href="karta-rostu-biznesu.pdf" target="_blank" data-ev="pdf">📄 Завантажити PDF з прикладом</a>
