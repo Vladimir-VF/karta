@@ -258,6 +258,17 @@ h1 span{background:linear-gradient(90deg,var(--ink) 0%,#5a4a12 40%,var(--ink) 80
 .btn.sm b{font-size:14px}
 .btn.sm small{font-size:13px;opacity:.65;margin-top:3px}
 .btn.sm.ok{background:#12301f;border-color:#2a7a4e}
+
+.ai.big a{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 18px 18px 24px;border-radius:24px;animation:pulse 2.4s ease-out infinite;transition:transform .15s ease}
+.ai.big a+a{animation-delay:1.2s}
+.ai.big a:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-18deg);animation:shine 3s ease-in-out infinite}
+.ai.big a+a:after{animation-delay:1.5s}
+.ai.big a span{position:absolute;left:24px;top:12px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.6}
+.ai.big a b{font-size:26px;line-height:1;margin-top:14px}
+.ai.big a i.go{flex:none;width:52px;height:52px;border-radius:16px;background:var(--ink);display:flex;align-items:center;justify-content:center;transition:transform .2s ease}
+.ai.big a i.go svg{width:26px;height:26px}
+.ai.big a:hover i.go{transform:translate(2px,-2px)}
+.ai.big a:active{transform:scale(.97)}
 </style><script>
 (function(){var u=new URL(location.href),s=u.searchParams.get('s');if(s&&!u.searchParams.get('utm_source')){var med={dm:'direct_message',bio:'bio',pdf:'qr',reels:'reels',stories:'stories'}[s]||'link';u.searchParams.set('utm_source','instagram');u.searchParams.set('utm_medium',med);u.searchParams.set('utm_campaign','karta');u.searchParams.set('utm_content',s);u.searchParams.delete('s');history.replaceState(null,'',u.toString())}})();
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-P92X5YKVY9');
@@ -273,7 +284,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   <h1 class="in-2">Карта зростання <span>бізнесу</span></h1>
   <p class="lead in-3">За 5&nbsp;хвилин ШІ підкаже, де твій бізнес може втрачати клієнтів, і запропонує план дій на 30&nbsp;днів.</p>
   <div class="card hc in-4">
-   <div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><b>Відкрити в ChatGPT</b><small>з готовим промптом</small></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><b>Відкрити в Claude</b><small>з готовим промптом</small></a></div>
+   <div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div>
    <div class="steps"><div class="s"><i>1</i>Тиснеш кнопку вище, промпт уже вставлений</div><div class="s"><i>2</i>Додаєш скриншот шапки свого інстаграму</div><div class="s"><i>3</i>Відповідаєш на 5 питань і отримуєш&nbsp;карту</div></div>
    <button class="btn cp sm" data-src="hero"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат відкрився порожнім</small></span></button>
   </div>
@@ -347,7 +358,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   </div>
  </div>
  <div>
-  <div class="card"><div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><b>Відкрити в ChatGPT</b><small>з готовим промптом</small></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><b>Відкрити в Claude</b><small>з готовим промптом</small></a></div><button class="btn cp sm" data-src="final"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат відкрився порожнім</small></span></button></div>
+  <div class="card"><div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div><button class="btn cp sm" data-src="final"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат відкрився порожнім</small></span></button></div>
   <a class="fol" href="https://www.instagram.com/fedorov.growth/" target="_blank" rel="noopener" data-ev="follow"><div><b>@fedorov.growth</b><span>щотижня нові інструменти для бізнесу</span></div><em>Підписатися</em></a>
   <div class="ask"><b>Чекатиму на твій фідбек 🙌</b><span>Отримав карту? Скинь мені в директ свій бал або скрин, що ШІ знайшов. І буду вдячний за підписку, там далі ще більше корисного.</span><a href="https://ig.me/m/fedorov.growth" target="_blank" rel="noopener" data-ev="feedback">Написати в директ ↗</a></div>
   <a class="pdf" href="karta-rostu-biznesu.pdf" target="_blank" data-ev="pdf">📄 Завантажити PDF з прикладом</a>
