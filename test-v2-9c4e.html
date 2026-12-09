@@ -313,6 +313,15 @@ p,.bub p,.pt em{text-wrap:pretty}
 .faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--h);display:flex;align-items:center;justify-content:center;font-weight:900}
 .faq details[open] summary:after{content:"−"}
 .faq details p{padding:0 20px 18px;line-height:1.45;font-weight:600;text-wrap:pretty}
+
+.dock{padding:8px;border-radius:30px;background:rgba(11,11,13,.94);box-shadow:0 14px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06);transform:translateY(calc(100% + 70px));opacity:0;visibility:hidden;transition:transform .35s cubic-bezier(.2,1,.3,1),opacity .25s ease,visibility 0s linear .35s}
+.dock.on{transform:none;opacity:1;visibility:visible;transition-delay:0s}
+.dock .ai.big.two{gap:8px}
+.dock .ai.big.two a{padding:11px 10px 11px 16px;border-radius:22px;animation:none;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -2px 0 rgba(0,0,0,.12) inset}
+.dock .ai.big.two a:after{display:none}
+.dock .ai.big.two a b{font-size:16px;margin-top:0}
+.dock .ai.big.two a i.go{width:34px;height:34px;border-radius:11px}
+.dock .ai.big.two a i.go svg{width:18px;height:18px}
 @media (max-width:430px){.band{flex-direction:column;align-items:flex-start;gap:6px}.band b{width:auto}}
 </style><script>
 (function(){var u=new URL(location.href),s=u.searchParams.get('s');if(s&&!u.searchParams.get('utm_source')){var med={dm:'direct_message',bio:'bio',pdf:'qr',reels:'reels',stories:'stories'}[s]||'link';u.searchParams.set('utm_source','instagram');u.searchParams.set('utm_medium',med);u.searchParams.set('utm_campaign','karta');u.searchParams.set('utm_content',s);u.searchParams.delete('s');history.replaceState(null,'',u.toString())}})();
