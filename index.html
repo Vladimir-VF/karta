@@ -1,4 +1,5 @@
 <!doctype html><html lang="uk"><head>
+
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Карта зростання бізнесу · fedorov.growth</title>
 <meta name="description" content="За 5 хвилин ШІ підкаже, де твій бізнес може втрачати клієнтів, і запропонує план дій на 30 днів. Промпт від @fedorov.growth">
@@ -292,6 +293,42 @@ p,.bub p,.pt em{text-wrap:pretty}
 
 .ring span{white-space:nowrap}
 @media (max-width:430px){.res{flex-direction:column;align-items:flex-start;gap:12px}.goal span{font-size:11px;letter-spacing:.8px}.fol span{font-size:13px}}
+
+.trust{margin-top:12px;font-size:14px;font-weight:700;color:#45484e;text-wrap:balance}
+.bands{margin-top:18px;display:grid;gap:10px}
+.band{display:flex;gap:16px;align-items:center;background:var(--card);color:#fff;border-radius:22px;padding:18px 20px;border-left:6px solid var(--h);box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.band.lo{border-color:var(--red)}.band.hi{border-color:var(--grn)}
+.band b{flex:none;width:132px;white-space:nowrap;font-family:Unbounded,sans-serif;font-weight:900;font-size:19px;text-transform:uppercase;line-height:1.1}
+.band.lo b{color:var(--red)}.band.mid b{color:var(--h)}.band.hi b{color:var(--grn)}
+.band p{font-size:15px;line-height:1.4;color:#e4e4e7;font-weight:600;text-wrap:pretty}
+.diff{margin-top:18px;display:grid;gap:10px}
+.diff>div{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:22px;padding:18px 20px;box-shadow:0 14px 30px rgba(0,0,0,.1)}
+.diff i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--h);color:var(--ink);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;font-family:Unbounded,sans-serif;font-size:15px}
+.diff p{font-size:16px;line-height:1.4;font-weight:600;color:#2b2d31;text-wrap:pretty}.diff b{font-weight:800;color:var(--ink)}
+.note{margin-top:12px;font-size:14px;font-weight:700;color:#45484e;text-wrap:balance}
+.faq{margin-top:18px;display:grid;gap:10px}
+.faq details{margin:0;background:#fff;border-radius:20px;padding:0;box-shadow:0 10px 24px rgba(0,0,0,.08);color:#2b2d31;font-size:16px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 20px;font-weight:800;color:var(--ink);position:relative;line-height:1.3;text-wrap:balance}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--h);display:flex;align-items:center;justify-content:center;font-weight:900}
+.faq details[open] summary:after{content:"−"}
+.faq details p{padding:0 20px 18px;line-height:1.45;font-weight:600;text-wrap:pretty}
+
+.dock{padding:8px;border-radius:30px;background:rgba(11,11,13,.94);box-shadow:0 14px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06);transform:translateY(calc(100% + 70px));opacity:0;visibility:hidden;transition:transform .35s cubic-bezier(.2,1,.3,1),opacity .25s ease,visibility 0s linear .35s}
+.dock.on{transform:none;opacity:1;visibility:visible;transition-delay:0s}
+.dock .ai.big.two{gap:8px}
+.dock .ai.big.two a{padding:11px 10px 11px 16px;border-radius:22px;animation:none;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -2px 0 rgba(0,0,0,.12) inset}
+.dock .ai.big.two a:after{display:none}
+.dock .ai.big.two a b{font-size:16px;margin-top:0}
+.dock .ai.big.two a i.go{width:34px;height:34px;border-radius:11px}
+.dock .ai.big.two a i.go svg{width:18px;height:18px}
+
+@media (min-width:900px) and (max-width:1199px){.final>div{min-width:0}.who{grid-template-columns:116px minmax(0,1fr);padding:22px;gap:16px;min-width:0}.wph{width:116px;height:116px;border-radius:24px}.wtx b{font-size:22px}.wtx span{font-size:14px}.wst b{font-size:24px}.wst span{font-size:11.5px}.wst div{padding:12px 6px}}
+
+body:before{inset:auto;top:0;left:0;right:0;height:100lvh;transform:translateZ(0);will-change:transform}
+.ai.big a,.btn{animation:none}
+.ai.big a{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -3px 0 rgba(0,0,0,.12) inset,0 10px 26px rgba(255,200,60,.35)}
+@media (max-width:430px){.band{flex-direction:column;align-items:flex-start;gap:6px}.band b{width:auto}}
 </style><script>
 (function(){var u=new URL(location.href),s=u.searchParams.get('s');if(s&&!u.searchParams.get('utm_source')){var med={dm:'direct_message',bio:'bio',pdf:'qr',reels:'reels',stories:'stories'}[s]||'link';u.searchParams.set('utm_source','instagram');u.searchParams.set('utm_medium',med);u.searchParams.set('utm_campaign','karta');u.searchParams.set('utm_content',s);u.searchParams.delete('s');history.replaceState(null,'',u.toString())}})();
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-P92X5YKVY9');
@@ -305,7 +342,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
  <div class="hl">
   <div class="gift"><i>🎁</i> Мій подарунок тобі</div>
   <h1 class="in-2">Карта зростання <span>бізнесу</span></h1>
-  <p class="lead in-3">За 5&nbsp;хвилин ШІ підкаже, де твій бізнес може втрачати клієнтів, і запропонує план дій на 30&nbsp;днів.</p>
+  <p class="lead in-3">За 5&nbsp;хвилин ШІ порахує твій бал зі&nbsp;100, покаже, де бізнес втрачає клієнтів, і дасть план дій на 30&nbsp;днів.</p>
   <div class="card hc in-4">
    <div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div>
    <div class="steps"><div class="s"><i>1</i>Тиснеш кнопку, промпт уже вставлений</div><div class="s"><i>2</i>Додаєш скриншот верху профілю</div><div class="s"><i>3</i>Відповідаєш на 5 питань і отримуєш&nbsp;карту</div></div>
@@ -313,6 +350,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
   </div>
   <div class="shot-tip in-5"><b>📱</b><span>Потрібен лише скриншот верху профілю, де видно шапку, актуальне і перші пости. Реклама не&nbsp;обовʼязкова.</span></div>
   <div class="chips"><span>ChatGPT</span><span>Claude</span><span>або інший ШІ</span><span class="y">~5 хвилин</span></div>
+  <p class="trust">🔒 Без реєстрації у мене і без email. Скриншот бачить тільки твій ШІ.</p>
  </div>
  <div class="stack" aria-hidden="true">
   <div class="fc f1"><div class="fl">Бал профілю</div><div class="frow"><div class="ring" style="--s:120px" data-v="50"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#2c2c33" stroke-width="9"/><circle class="arc" cx="50" cy="50" r="42" fill="none" stroke="#FFD25A" stroke-width="9" stroke-linecap="round"/></svg><div><b class="cnt" data-to="50">0</b><span>зі 100</span></div></div><div class="fz"><p>Шапка<i style="--w:60%"></i></p><p>Контент<i style="--w:60%"></i></p><p>Шлях до заявки<i class="g" style="--w:80%"></i></p><p>Репутація<i style="--w:50%"></i></p><p>Реклама<i class="r" style="--w:4%"></i></p></div></div></div>
@@ -367,6 +405,33 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
  </div>
 </section>
 
+
+<section class="sec rv"><span class="kick">Що означає бал</span><h2>Твій бал зі&nbsp;100</h2><p class="sub">Порівнюй бал із самим собою через 30&nbsp;днів, а не з іншими.</p>
+ <div class="bands">
+  <div class="band lo"><b>до 40</b><p>Профіль зараз не приводить клієнтів. Починай із семи днів із карти, там найбільший ефект.</p></div>
+  <div class="band mid"><b>40 до 70</b><p>База є, але клієнти просочуються. Виправ три найслабші зони, і бал піде вгору.</p></div>
+  <div class="band hi"><b>від 70</b><p>Профіль працює. Час дивитись на рекламу і конкурентів, щоб рости далі.</p></div>
+ </div>
+</section>
+
+<section class="sec rv"><span class="kick">Чим це відрізняється</span><h2>Не просто запит до&nbsp;ШІ</h2>
+ <div class="diff">
+  <div><i>1</i><p><b>Дивиться не лише профіль.</b> Перевіряє Google Карти, відгуки, сайт і згадки в мережі.</p></div>
+  <div><i>2</i><p><b>Порівнює з конкурентами.</b> Заглядає в бібліотеку реклами Meta і бере трьох найближчих у твоєму місті.</p></div>
+  <div><i>3</i><p><b>Дає готове, а не поради.</b> План на 7 і 30&nbsp;днів, опис профілю, ідеї рілсів і текст реклами.</p></div>
+ </div>
+ <p class="note">Якщо в твого ШІ немає пошуку, він попросить назвати конкурентів, решта працює так само.</p>
+</section>
+
+<section class="sec rv"><span class="kick">Питання</span><h2>Перед тим як почати</h2>
+ <div class="faq">
+  <details><summary>Потрібна підписка на ChatGPT чи Claude?</summary><p>Ні, достатньо звичайного акаунта. Якщо в ШІ немає пошуку, він попросить тебе назвати конкурентів.</p></details>
+  <details><summary>Хто бачить мій скриншот?</summary><p>Тільки твій ШІ. Промпт працює в твоєму чаті, до мене нічого не йде, поки ти сам не напишеш мені.</p></details>
+  <details><summary>Підходить, якщо в мене тільки онлайн?</summary><p>Так. Для інтернет-магазину чи експерта ШІ оцінює репутацію за відгуками на сайті, у телеграмі чи на маркетплейсі.</p></details>
+  <details><summary>Що робити з картою далі?</summary><p>Зроби сім днів із плану. Через 30 днів встав той самий промпт ще раз і порівняй бал. Хочеш обговорити, скинь мені бал у директ.</p></details>
+ </div>
+</section>
+
 <section class="final rv">
  <div>
   <span class="kick">Твоя черга</span><h2>Твоя карта за 5&nbsp;хвилин</h2>
@@ -383,7 +448,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
  <div>
   <div class="card"><div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div><button class="btn cp sm" data-src="final"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат порожній</small></span></button></div>
   <a class="fol" href="https://www.instagram.com/fedorov.growth/" target="_blank" rel="noopener" data-ev="follow"><div><b>@fedorov.growth</b><span>щотижня нові інструменти для бізнесу</span></div><em>Підписатися</em></a>
-  <div class="ask"><b>Чекатиму на твій фідбек 🙌</b><span>Отримав карту? Скинь мені в директ свій бал або скрин, що ШІ знайшов. І буду вдячний за підписку, там далі ще більше корисного.</span><a href="https://ig.me/m/fedorov.growth" target="_blank" rel="noopener" data-ev="feedback">Написати в директ ↗</a></div>
+  <div class="ask"><b>Чекатиму на твій фідбек 🙌</b><span>Отримав карту? Скинь мені в директ свій бал або скрин, що ШІ знайшов. А через 30 днів повтори карту і порівняй бал. І буду вдячний за підписку, там далі ще більше корисного.</span><a href="https://ig.me/m/fedorov.growth" target="_blank" rel="noopener" data-ev="feedback">Написати в директ ↗</a></div>
   <a class="pdf" href="karta-rostu-biznesu.pdf" target="_blank" data-ev="pdf">📄 Завантажити PDF з прикладом</a>
   <details><summary>Не копіюється? Ось запасні варіанти</summary><a class="gd" href="https://docs.google.com/document/d/1f1nzrb40J2dR447kLqngpsiQiy5BRvG31sTEu9iVBhM/edit" target="_blank" rel="noopener" data-ev="gdoc">Відкрити промпт у Google Docs ↗</a><textarea id="t" readonly></textarea></details>
  </div>
@@ -393,7 +458,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 <div class="dock" id="dock"><div class="ai big two"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div></div>
 <div class="toast" id="o">✓ Скопійовано. Тепер встав у ШІ</div>
 <script>
-const P="Ти маркетолог з 9 роками практики в малому бізнесі: салони, магазини, кав'ярні, сервіси, експерти. Склади мені «Карту зростання бізнесу» за скриншотом мого інстаграму і моїми відповідями. Працюй однаково в будь-якому ШІ: та сама структура, та сама шкала.\n\nКРОК 1. Якщо в моєму повідомленні ще немає відповідей на 5 питань нижче, карту не починай, навіть якщо я пишу «зроби карту». Спершу коротко задай ці питання одним повідомленням, з прикладом відповіді біля кожного, і чекай. Якщо відповіді вже є, одразу переходь до карти.\n1. Що продаєш, як називається бізнес, у якому місті, який середній чек?\n2. Хто твій найкращий клієнт?\n3. Звідки зараз приходять клієнти і скільки нових на тиждень?\n4. Чи є реклама і скільки на неї йде на місяць?\n5. Яка мета на 3 місяці?\n\nКРОК 2. Перевір мій бізнес в інтернеті. Знайди за назвою бізнесу і містом з моїх відповідей (якщо їх не видно, візьми з профілю):\n- Google Карти: рейтинг, кількість відгуків, про що 3 останні негативні відгуки, чи відповідає власник. Якщо карти напряму не відкриваються, шукай «назва + місто + відгуки» і познач, звідки цифри.\n- Сайт, телеграм-канал, тікток, інші соцмережі: є чи немає, коли було останнє оновлення.\n- Акції і згадки в інтернеті за останні 3 місяці.\n- Бібліотека реклами Meta (facebook.com/ads/library): чи крутять рекламу зараз я і конкуренти, скільки активних оголошень, з якою пропозицією, як давно. Якщо відкрити не вдалося, дай пряме посилання на пошук за назвою кожного (https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=UA&q=НАЗВА) і скажи, на що там подивитися.\n- 3 найближчі конкуренти в моєму місті: рейтинг на картах, чим вони виграють у мене.\nЯкщо щось не знайшов, так і напиши, не вигадуй. Якщо пошук недоступний, скажи про це одним рядком і попроси мене назвати 2-3 конкурентів (нік або назва, місто) і при бажанні скинути їхні скриншоти. Таблицю конкурентів заповнюй тільки з того, що я дав, решту познач «потрібен пошук». Якщо в мене нема точки на карті (онлайн-бізнес), репутацію оцінюй за відгуками на сайті, у телеграмі чи на маркетплейсі, які я назву.\n\nКРОК 3. Склади карту строго в такому порядку.\n\nБАЛ ПРОФІЛЮ\nОціни 5 зон від 0 до 10: шапка і пропозиція, контент, шлях до заявки (директ, кнопки, посилання, актуальне), репутація (карти, відгуки, згадки), реклама. Одним рядком поясни кожну оцінку. Загальний бал рахуй тільки так: сума 5 оцінок × 2, і пиши у форматі «N зі 100».\n\nГОЛОВНЕ, ЩО ЗАВАЖАЄ\nОдне речення по-людськи, без докорів: конкретна деталь з мого профілю і що вона коштує бізнесу. Наприклад: «Перший закріплений пост про пошук майстра, тому новий клієнт бачить вакансію, а не причину записатися».\n\nТИ І КОНКУРЕНТИ\nКоротка таблиця: я і 3 конкуренти. Рейтинг і відгуки на картах, чи крутять рекламу і з якою пропозицією, сильна сторона кожного, що мені взяти собі.\n\n3 МІСЦЯ, ДЕ ТИ ВТРАЧАЄШ КЛІЄНТІВ\nТри найслабші зони. Для кожної коротко: проблема одним рядком, доказ (що бачу на скриншоті або знайшов в інтернеті), що зробити одним рядком.\n\nЩО ЗРОБИТИ ЗА 7 ДНІВ\n5 дій по порядку, кожна до години, з часом біля кожної.\n\nГОТОВІ ТЕКСТИ\n- Опис профілю до 150 знаків: що і для кого, чому до тебе, заклик.\n- Пропозиція для нових клієнтів: що, для кого, бонус, обмеження в часі. Якщо пропонуєш знижку, познач, що її розмір вирішує власник.\n- 3 ідеї рілсів: гачок першої секунди, що в кадрі, заклик у кінці.\n- Перший рекламний текст до 125 знаків і опис картинки до нього. Тільки текстом: без макета оголошення, без сайту і без посилання.\n\nПЛАН НА 30 ДНІВ\n4 тижні, по рядку на тиждень.\n\nГОЛОВНА ЦИФРА\nЯку одну цифру рахувати щотижня і якою вона має стати через місяць, від моїх нинішніх цифр. Якщо цифр немає, перший тиждень це замір, далі ціль від нього.\n\nПравила:\n- Карта завжди містить усі розділи з КРОКУ 3, навіть якщо зазвичай ти відповідаєш коротко.\n- Тільки факти зі скриншоту, моїх відповідей і того, що реально знайшов в інтернеті, з посиланням на джерело. Не вигадуй сайти, посилання, відгуки, імена, адреси, цифри. Цифри з профілю (підписники) не виноси на картки як головні показники, головні показники це гроші і клієнти. Якщо чогось не видно, напиши «зі скриншоту не видно».\n- Українською, коротко, без загальних порад на кшталт «публікуй регулярно». Кожна порада про мій бізнес.\n- Оформи гарно: якщо вмієш робити візуальні блоки (картки, віджети, артефакт, інтерактив), зроби карту так: картки з цифрами, шкали, таблиці, чекліст. Якщо ні, заголовки, таблиці і чекліст текстом. Не додавай чужих фото і макетів реклами.\n- Тон дружній, але серйозний: як досвідчений маркетолог, який хоче допомогти, а не критикує.\n- В кінці додай блок «ЯКЩО ХОЧЕШ ОБГОВОРИТИ КАРТУ»: 3-4 рядки, які я за бажанням можу надіслати автору карти в директ @fedorov.growth: «Привіт, зробив Карту зростання бізнесу. Мій бал N зі 100. Ніша і місто: … Головне, що заважає: … Мета на 3 місяці: …». Без назви мого бізнесу. Надсилати чи ні, вирішую я.\n- Останнім рядком: «Карту склав промпт від @fedorov.growth.»";
+const P="Ти маркетолог з 9 роками практики в малому бізнесі: салони, магазини, кав'ярні, сервіси, експерти. Склади мені «Карту зростання бізнесу» за скриншотом мого інстаграму і моїми відповідями. Працюй однаково в будь-якому ШІ: та сама структура, та сама шкала.\n\nКРОК 1. Якщо в моєму повідомленні ще немає відповідей на 5 питань нижче, карту не починай, навіть якщо я пишу «зроби карту». Спершу коротко задай ці питання одним повідомленням, з прикладом відповіді біля кожного, і чекай. Якщо відповіді вже є, одразу переходь до карти.\n1. Що продаєш, як називається бізнес, у якому місті, який середній чек?\n2. Хто твій найкращий клієнт?\n3. Звідки зараз приходять клієнти і скільки нових на тиждень?\n4. Чи є реклама і скільки на неї йде на місяць?\n5. Яка мета на 3 місяці?\n\nКРОК 2. Перевір мій бізнес в інтернеті. Знайди за назвою бізнесу і містом з моїх відповідей (якщо їх не видно, візьми з профілю):\n- Google Карти: рейтинг, кількість відгуків, про що 3 останні негативні відгуки, чи відповідає власник. Якщо карти напряму не відкриваються, шукай «назва + місто + відгуки» і познач, звідки цифри.\n- Сайт, телеграм-канал, тікток, інші соцмережі: є чи немає, коли було останнє оновлення.\n- Акції і згадки в інтернеті за останні 3 місяці.\n- Бібліотека реклами Meta (facebook.com/ads/library): чи крутять рекламу зараз я і конкуренти, скільки активних оголошень, з якою пропозицією, як давно. Якщо відкрити не вдалося, дай пряме посилання на пошук за назвою кожного (https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=UA&q=НАЗВА) і скажи, на що там подивитися.\n- 3 найближчі конкуренти в моєму місті: рейтинг на картах, чим вони виграють у мене.\nЯкщо щось не знайшов, так і напиши, не вигадуй. Якщо пошук недоступний, скажи про це одним рядком і попроси мене назвати 2-3 конкурентів (нік або назва, місто) і при бажанні скинути їхні скриншоти. Таблицю конкурентів заповнюй тільки з того, що я дав, решту познач «потрібен пошук». Якщо в мене нема точки на карті (онлайн-бізнес), репутацію оцінюй за відгуками на сайті, у телеграмі чи на маркетплейсі, які я назву.\n\nКРОК 3. Склади карту строго в такому порядку.\n\nБАЛ ПРОФІЛЮ\nОціни 5 зон від 0 до 10: шапка і пропозиція, контент, шлях до заявки (директ, кнопки, посилання, актуальне), репутація (карти, відгуки, згадки), реклама. Одним рядком поясни кожну оцінку. Загальний бал рахуй тільки так: сума 5 оцінок × 2, і пиши у форматі «N зі 100».\n\nГОЛОВНЕ, ЩО ЗАВАЖАЄ\nОдне речення по-людськи, без докорів: конкретна деталь з мого профілю і що вона коштує бізнесу. Наприклад: «Перший закріплений пост про пошук майстра, тому новий клієнт бачить вакансію, а не причину записатися».\n\nТИ І КОНКУРЕНТИ\nКоротка таблиця: я і 3 конкуренти. Рейтинг і відгуки на картах, чи крутять рекламу і з якою пропозицією, сильна сторона кожного, що мені взяти собі.\n\n3 МІСЦЯ, ДЕ ТИ ВТРАЧАЄШ КЛІЄНТІВ\nТри найслабші зони. Для кожної коротко: проблема одним рядком, доказ (що бачу на скриншоті або знайшов в інтернеті), що зробити одним рядком.\n\nЩО ЗРОБИТИ ЗА 7 ДНІВ\n5 дій по порядку, кожна до години, з часом біля кожної.\n\nГОТОВІ ТЕКСТИ\n- Опис профілю до 150 знаків: що і для кого, чому до тебе, заклик.\n- Пропозиція для нових клієнтів: що, для кого, бонус, обмеження в часі. Якщо пропонуєш знижку, познач, що її розмір вирішує власник.\n- 3 ідеї рілсів: гачок першої секунди, що в кадрі, заклик у кінці.\n- Перший рекламний текст до 125 знаків і опис картинки до нього. Тільки текстом: без макета оголошення, без сайту і без посилання.\n\nПЛАН НА 30 ДНІВ\n4 тижні, по рядку на тиждень.\n\nГОЛОВНА ЦИФРА\nЯку одну цифру рахувати щотижня і якою вона має стати через місяць, від моїх нинішніх цифр. Якщо цифр немає, перший тиждень це замір, далі ціль від нього.\n\nПравила:\n- Карта завжди містить усі розділи з КРОКУ 3, навіть якщо зазвичай ти відповідаєш коротко.\n- Тільки факти зі скриншоту, моїх відповідей і того, що реально знайшов в інтернеті, з посиланням на джерело. Не вигадуй сайти, посилання, відгуки, імена, адреси, цифри. Цифри з профілю (підписники) не виноси на картки як головні показники, головні показники це гроші і клієнти. Якщо чогось не видно, напиши «зі скриншоту не видно».\n- Українською, коротко, без загальних порад на кшталт «публікуй регулярно». Кожна порада про мій бізнес.\n- Оформи гарно: якщо вмієш робити візуальні блоки (картки, віджети, артефакт, інтерактив), зроби карту так: картки з цифрами, шкали, таблиці, чекліст. Якщо ні, заголовки, таблиці і чекліст текстом. Не додавай чужих фото і макетів реклами.\n- Тон дружній, але серйозний: як досвідчений маркетолог, який хоче допомогти, а не критикує.\n- Після розділу ГОЛОВНА ЦИФРА додай один рядок: «Через 30 днів встав цей самий промпт із новим скриншотом і порівняй бал.»\n- В кінці додай блок «ЯКЩО ХОЧЕШ ОБГОВОРИТИ КАРТУ»: 3-4 рядки, які я за бажанням можу надіслати автору карти в директ @fedorov.growth: «Привіт, зробив Карту зростання бізнесу. Мій бал N зі 100. Ніша і місто: … Головне, що заважає: … Мета на 3 місяці: …». Без назви мого бізнесу. Надсилати чи ні, вирішую я.\n- Останнім рядком: «Карту склав промпт від @fedorov.growth.»";
 const q=new URLSearchParams(location.search);const SRC=q.get('s')||q.get('utm_content')||q.get('utm_source')||(document.referrer?'ref':'direct');
 function track(ev){try{gtag('event',ev,{source:SRC,event_category:'karta'})}catch(e){}}
 const t=document.getElementById('t');t.value=P;const o=document.getElementById('o');
