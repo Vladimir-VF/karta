@@ -1,0 +1,474 @@
+<!doctype html><html lang="uk"><head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Карта зростання бізнесу · fedorov.growth</title>
+<meta name="description" content="За 5 хвилин ШІ підкаже, де твій бізнес може втрачати клієнтів, і запропонує план дій на 30 днів. Промпт від @fedorov.growth">
+<meta property="og:title" content="🎁 Карта зростання бізнесу"><meta property="og:description" content="За 5 хвилин ШІ підкаже, де твій бізнес може втрачати клієнтів, і запропонує план дій на 30 днів">
+<meta name="theme-color" content="#e9ebee">
+<link rel="icon" href="img/knot.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--h:#FFD25A;--h2:#ffbf2e;--ink:#0b0b0d;--card:#121215;--mut:#a3a5ab;--red:#ff6b4a;--grn:#7ee2a8}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#e4e6ea}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 420px at 100% 100%,rgba(255,210,90,.42),transparent 70%),radial-gradient(600px 460px at 0 0,#fff,transparent 70%),
+linear-gradient(rgba(10,10,11,.09) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(10,10,11,.09) 1px,transparent 1px) 0 0/44px 44px,
+linear-gradient(rgba(10,10,11,.04) 1px,transparent 1px) 0 0/11px 11px,linear-gradient(90deg,rgba(10,10,11,.04) 1px,transparent 1px) 0 0/11px 11px,
+linear-gradient(160deg,#f2f3f5,#d4d7dc 45%,#eceef1 70%,#c3c7cd)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2{font-family:Unbounded,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.5px;line-height:1.03}
+h2{font-size:32px}
+.hd{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;padding-top:22px}.hd img{width:30px}
+.hd a{margin-left:auto;text-decoration:none;color:var(--ink);font-weight:800;font-size:13px;background:#fff;padding:8px 12px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.08)}
+/* hero */
+.hero{padding-bottom:20px}
+.gift{display:inline-block;margin-top:24px;background:var(--h);font-weight:800;font-size:16px;padding:10px 16px;border-radius:999px;box-shadow:0 8px 18px rgba(160,120,0,.3);transform-origin:20% 80%;animation:wig 2.6s ease-in-out infinite}
+.gift i{display:inline-block;font-style:normal;animation:hop 2.6s ease-in-out infinite}
+@keyframes wig{0%,60%,100%{transform:rotate(-2deg) scale(1)}66%{transform:rotate(-7deg) scale(1.06)}72%{transform:rotate(4deg) scale(1.06)}78%{transform:rotate(-5deg) scale(1.04)}84%{transform:rotate(2deg) scale(1.02)}90%{transform:rotate(-2deg) scale(1)}}
+@keyframes hop{0%,60%,100%{transform:translateY(0)}68%{transform:translateY(-5px) rotate(-12deg)}76%{transform:translateY(0)}82%{transform:translateY(-3px) rotate(8deg)}88%{transform:translateY(0)}}
+h1{font-size:clamp(28px,8.4vw,36px);margin-top:14px}
+.lead{font-size:19px;line-height:1.4;font-weight:700;color:#2b2d31;margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-weight:800;font-size:13px;padding:8px 12px;border-radius:999px;background:var(--ink);color:#fff}
+.chips span.y{background:var(--h);color:var(--ink)}
+.card{background:var(--card);color:#fff;border-radius:30px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.hero .card{margin-top:22px}
+.btn{position:relative;overflow:hidden;width:100%;border:0;border-radius:22px;cursor:pointer;color:var(--ink);
+background:linear-gradient(180deg,#ffe08a 0%,var(--h) 45%,var(--h2) 100%);padding:22px 20px 20px;display:flex;align-items:center;gap:16px;text-align:left;font-family:inherit;
+box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -3px 0 rgba(0,0,0,.12) inset,0 14px 34px rgba(255,200,60,.45);animation:pulse 2.4s ease-out infinite;transition:transform .12s ease}
+.btn:active{transform:scale(.97)}
+.btn .ic{flex:none;width:58px;height:58px;border-radius:16px;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.btn .ic svg{width:28px;height:28px}
+.btn b{display:block;font-family:Unbounded,sans-serif;font-weight:900;font-size:21px;text-transform:uppercase;line-height:1.05}
+.btn small{display:block;font-size:14px;font-weight:700;opacity:.75;margin-top:5px}
+.btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-18deg);animation:shine 3s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-60%}100%{left:130%}}
+@keyframes pulse{0%{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -3px 0 rgba(0,0,0,.12) inset,0 14px 34px rgba(255,200,60,.45),0 0 0 0 rgba(255,210,90,.55)}70%{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -3px 0 rgba(0,0,0,.12) inset,0 14px 34px rgba(255,200,60,.45),0 0 0 18px rgba(255,210,90,0)}100%{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -3px 0 rgba(0,0,0,.12) inset,0 14px 34px rgba(255,200,60,.45),0 0 0 0 rgba(255,210,90,0)}}
+.btn.ok{background:linear-gradient(180deg,#a8f0c6,#7ee2a8 50%,#5bd08c);animation:none}.btn.ok:after{display:none}.btn.ok .ic{background:#0b3d22}
+.steps{margin-top:18px;display:flex;flex-direction:column;gap:10px}
+.s{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.4;color:#e4e4e7}
+.s i{flex:none;width:28px;height:28px;border-radius:50%;background:#26262c;color:var(--h);display:flex;align-items:center;justify-content:center;font-style:normal;font-family:Inter,sans-serif;font-weight:800;font-size:14px}
+.s.on i{background:var(--h);color:var(--ink)}
+.ai{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.ai a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;font-weight:800;font-size:17px;padding:16px 10px;border-radius:16px;background:#1f1f24;border:1px solid #34343b;white-space:nowrap;transition:all .2s}
+.ai.hl a{background:#fff;color:var(--ink);border-color:#fff}
+/* sections */
+section.sec{padding:46px 0 0}
+.kick{display:inline-block;font-weight:800;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;background:var(--ink);color:var(--h);padding:8px 14px;border-radius:999px;margin-bottom:12px}
+.sub{font-size:17px;line-height:1.45;font-weight:600;color:#2b2d31;margin-top:10px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.pains{margin-top:18px;background:var(--card);color:#fff;border-radius:28px;padding:6px 22px;box-shadow:0 18px 40px rgba(0,0,0,.2)}
+.pain{display:flex;gap:16px;align-items:center;padding:18px 0;border-top:1px solid #2a2a30}
+.pain:first-child{border-top:0}
+.px{flex:none;width:40px;height:40px;border-radius:50%;border:2px solid #3a3a42;color:var(--red);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:16px;font-weight:800}
+.pt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.pt b{font-size:19px;line-height:1.2;font-weight:800}
+.pt em{font-style:normal;font-size:16px;line-height:1.3;font-weight:600;color:#a3a5ab}
+.nw{white-space:nowrap}.pn{display:none}
+@media (min-width:900px){.pains{padding:8px 28px}.pain{padding:22px 0}.pt b{font-size:21px}.pt em{font-size:17px}}
+
+
+.turn{margin-top:14px;background:var(--h);border-radius:26px;padding:22px 24px;box-shadow:0 18px 40px rgba(160,120,0,.25)}
+.turn b{display:block;font-family:Unbounded;font-weight:900;font-size:22px;text-transform:uppercase}
+.turn p{font-size:17px;line-height:1.45;font-weight:600;margin-top:8px}
+.flow{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+.row{display:flex;gap:14px;align-items:flex-start}
+.st{flex:none;width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--h);font-family:Inter,sans-serif;font-weight:800;font-size:21px;display:flex;align-items:center;justify-content:center}
+.bub{flex:1;border-radius:24px;padding:18px 20px;background:var(--card);color:#fff;box-shadow:0 18px 40px rgba(0,0,0,.2)}
+.bub b{font-size:19px;font-weight:800;display:block;text-wrap:balance}.bub p{font-size:15px;line-height:1.45;color:#cfd0d3;margin-top:6px}
+.bub img{width:100%;border-radius:14px;display:block}
+.pchip{margin-top:12px;background:var(--h);color:var(--ink);padding:10px 14px;border-radius:14px;display:flex;align-items:center;gap:10px}.pchip i{font-style:normal;font-size:20px}.pchip span{display:flex;flex-direction:column;min-width:0}.pchip small{font-size:12px;font-weight:700;opacity:.7;line-height:1.2}.pchip b{font-size:15px;font-weight:800;line-height:1.25;white-space:nowrap;margin:0;color:var(--ink)}
+.typing{display:inline-flex;gap:5px;margin-top:10px}.typing i{width:8px;height:8px;border-radius:50%;background:var(--h);animation:ty 1.2s infinite}.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes ty{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
+.res{display:flex;gap:18px;align-items:center}
+.ring{position:relative;flex:none;width:var(--s);height:var(--s)}
+.ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.ring .arc{transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}
+.ring div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.ring b{font-family:Unbounded;font-weight:900;font-size:calc(var(--s)*.3);line-height:1}
+.ring span{font-weight:700;font-size:calc(var(--s)*.11);color:var(--mut);margin-top:4px}
+.score{margin-top:18px}
+.sh{display:flex;gap:20px;align-items:center;padding-bottom:16px;border-bottom:1px solid #2a2a30}
+.sh .t{font-size:14px;color:var(--mut);font-weight:700}.sh .v{font-family:Unbounded;font-weight:900;font-size:30px;margin-top:4px}
+.z{padding:12px 0}
+.zt{display:flex;justify-content:space-between;align-items:baseline;font-weight:800;font-size:17px}
+.zt em{font-style:normal;font-family:Unbounded;font-size:17px;color:var(--h)}.zt em.hi{color:var(--grn)}.zt em.lo{color:var(--red)}
+.tr{height:10px;border-radius:8px;background:#2c2c33;margin-top:8px;overflow:hidden}
+.tr i{display:block;height:100%;width:0;border-radius:8px;background:var(--h);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.tr i.hi{background:var(--grn)}.tr i.lo{background:var(--red);min-width:8px}
+.main{margin-top:14px;background:var(--h);border-radius:24px;padding:20px 22px;font-size:18px;line-height:1.35;font-weight:800;box-shadow:0 18px 40px rgba(160,120,0,.25)}
+.main span{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;opacity:.7;margin-bottom:6px}
+.comp{margin-top:18px;padding:8px 20px}
+.cr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-top:1px solid #2a2a30}
+.cr:first-child{border-top:0}
+.cr svg{width:22px;height:22px}
+.cr b{font-size:18px;font-weight:800}.cr .rt{font-family:Unbounded;font-weight:900;font-size:18px;text-align:right}
+.cr small{display:block;font-size:13px;color:var(--mut);font-weight:600;margin-top:3px}
+.cr.me b,.cr.me .rt{color:var(--h)}
+.fx{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.fx div{background:var(--card);color:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.fx b{display:block;font-size:15px;color:#ff8a65;font-weight:800}.fx p{font-size:17px;font-weight:700;margin-top:4px;line-height:1.35}
+.plan{margin-top:18px;padding:6px 20px}
+.ck{display:flex;gap:14px;align-items:center;padding:16px 0;border-top:1px solid #2a2a30;cursor:pointer;user-select:none}
+.ck:first-child{border-top:0}
+.ck i{flex:none;width:30px;height:30px;border:3px solid #5a5a63;border-radius:9px;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.ck.on i{background:var(--h);border-color:var(--h)}.ck.on i:after{content:"✓";color:var(--ink);font-weight:900;font-style:normal}
+.ck span{flex:1;font-size:17px;font-weight:700;line-height:1.3}.ck.on span{opacity:.55;text-decoration:line-through}
+.ck em{font-style:normal;font-weight:800;font-size:13px;color:var(--ink);background:var(--h);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.goal{margin-top:12px;background:var(--h);border-radius:24px;padding:20px 22px;display:flex;align-items:center;gap:18px;box-shadow:0 18px 40px rgba(160,120,0,.25)}
+.goal b{font-family:Unbounded;font-weight:900;font-size:44px;white-space:nowrap}.goal p{font-size:16px;font-weight:800;line-height:1.3}
+.goal span{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;opacity:.7;margin-bottom:4px}
+/* final */
+.final{position:relative;margin-top:50px;padding-bottom:30px}
+.final .card{position:relative;z-index:2}
+.fol{display:flex;align-items:center;gap:14px;margin-top:14px;text-decoration:none;color:#fff;background:var(--ink);border-radius:24px;padding:18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.22);position:relative;z-index:2}
+.fol div{flex:1}.fol b{display:block;font-size:17px;font-weight:800}.fol span{display:block;font-size:13px;color:#cfd0d3;margin-top:3px}
+.fol em{font-style:normal;background:var(--h);color:var(--ink);font-weight:800;font-size:14px;padding:10px 14px;border-radius:999px;white-space:nowrap}
+.roz{display:flex;align-items:center;gap:14px;margin-top:12px;text-decoration:none;color:var(--ink);background:var(--h);border-radius:24px;padding:16px 18px 16px 20px;box-shadow:0 14px 30px rgba(160,120,0,.22);position:relative;z-index:2}
+.roz div{flex:1}.roz b{display:block;font-size:17px;font-weight:800}.roz span{display:block;font-size:13px;font-weight:700;opacity:.7;margin-top:3px}
+.roz em{font-style:normal;font-family:Unbounded,sans-serif;font-weight:900;font-size:16px;background:var(--ink);color:var(--h);padding:12px 14px;border-radius:14px;white-space:nowrap}
+details{margin-top:18px;color:#45484e;font-size:13px;font-weight:600}
+details .gd{display:block;margin-top:10px;text-align:center;text-decoration:none;background:#fff;color:#0b0b0d;font-weight:800;font-size:15px;padding:14px;border-radius:14px;border:1px solid #c9ccd1}
+details textarea{width:100%;height:200px;margin-top:8px;background:#fff;color:#111;border:1px solid #c9ccd1;border-radius:12px;padding:10px;font-size:12px}
+.pdf{display:block;text-align:center;margin-top:14px;font-weight:800;font-size:14px;color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translate(-50%,200px);background:var(--ink);color:#fff;font-weight:800;font-size:15px;padding:14px 20px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:transform .3s cubic-bezier(.2,1.4,.4,1);white-space:nowrap;z-index:30}
+.toast.on{transform:translate(-50%,0)}
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;transform:translateY(140%);transition:transform .35s cubic-bezier(.2,1,.3,1)}
+.dock.on{transform:none}
+.dock .btn{padding:14px 16px;border-radius:20px;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.dock .btn .ic{width:44px;height:44px;border-radius:12px}.dock .btn .ic svg{width:22px;height:22px}.dock .btn b{font-size:17px}
+footer{padding:30px 0 120px;text-align:center;font-size:12px;color:#5d6066;font-weight:600}
+@media (min-width:900px){
+ .wrap{padding:0 40px}
+ .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;min-height:88vh}
+ h1{font-size:62px}.lead{font-size:24px;max-width:520px}.gift{font-size:19px;padding:12px 20px}
+ .btn{padding:28px 26px 26px}.btn .ic{width:68px;height:68px}.btn b{font-size:26px}
+ h2{font-size:46px}.sub{font-size:20px;max-width:760px}
+ section.sec{padding-top:90px}
+ .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+ .pains{margin-top:0}
+ .final{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+ .dock{left:auto;right:28px;width:420px}
+}
+
+/* hero v3 */
+h1 span{display:block}
+.hc{margin-top:22px}
+.stack{display:none}
+.av{flex:none;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#ffe7a0,var(--h) 60%,var(--h2));overflow:hidden;box-shadow:0 14px 30px rgba(160,120,0,.3),0 0 0 5px #fff}
+.av img{width:100%;height:auto;margin-top:8px;filter:none!important}
+.au{align-items:center!important}
+.fc{background:var(--card);color:#fff;border-radius:26px;padding:20px 22px;box-shadow:0 30px 70px rgba(0,0,0,.3),0 0 0 1px rgba(255,255,255,.06) inset}
+.fl{font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--h);margin-bottom:12px}
+.frow{display:flex;gap:20px;align-items:center}
+.fz{flex:1;display:flex;flex-direction:column;gap:8px}
+.fz p{font-size:13px;font-weight:700;color:#d4d5d8;display:flex;flex-direction:column;gap:5px}
+.fz i{display:block;height:7px;border-radius:6px;background:#2c2c33;position:relative;overflow:hidden}
+.fz i:after{content:"";position:absolute;inset:0;width:var(--w);background:var(--h);border-radius:6px;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both .4s}
+.fz i.g:after{background:var(--grn)}.fz i.r:after{background:var(--red)}
+@keyframes grow{from{width:0}}
+.f2 p{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid #2a2a30;font-size:15px}
+.f2 p:first-of-type{border-top:0}.f2 b{font-weight:800}.f2 span{color:var(--mut);font-weight:700}
+.f2 .me2 b,.f2 .me2 span{color:var(--h)}
+.f3 p{display:flex;align-items:center;gap:10px;padding:8px 0;font-size:15px;font-weight:700}
+.f3 i{width:20px;height:20px;border:2.5px solid #5a5a63;border-radius:6px;flex:none}
+.f3 i.on{background:var(--h);border-color:var(--h)}
+.f3 em{margin-left:auto;font-style:normal;font-size:11px;font-weight:800;background:var(--h);color:var(--ink);padding:3px 8px;border-radius:999px}
+.f4{background:var(--h);color:var(--ink)}
+.f4 span{font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:.7}
+.f4 b{display:block;font-family:Unbounded;font-weight:900;font-size:40px;margin-top:4px}
+.f4 small{font-size:13px;font-weight:800}
+@keyframes fl1{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-10px) rotate(var(--r))}}
+@media (min-width:900px){
+ .wrap{max-width:1240px}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;min-height:min(820px,calc(100vh - 70px));padding:30px 0 50px}
+ h1{font-size:clamp(44px,4.4vw,72px);line-height:1}
+ .hl{position:relative;z-index:6}
+ .lead{font-size:clamp(20px,1.6vw,26px);max-width:560px}
+ .hc{margin-top:30px;max-width:560px;padding:24px}
+ .hc .steps{display:none}
+ .chips{margin-top:18px}
+ .stack{display:block;position:relative;height:600px}
+ .fc{position:absolute;animation:fl1 6s ease-in-out infinite}
+ .f1{--r:-3deg;left:0;top:10px;width:410px;z-index:2}
+ .f2{--r:4deg;right:0;top:200px;width:270px;z-index:3;animation-delay:-1.5s}
+ .f3{--r:2deg;left:16px;top:340px;width:300px;z-index:4;animation-delay:-3s}
+ .f4{--r:-5deg;right:0;top:450px;width:214px;z-index:5;animation-delay:-4.5s}
+ .av{width:170px;height:170px}
+}
+@media (min-width:900px) and (max-width:1199px){.stack{height:520px}.f2,.f4{display:none}.f1{width:100%;max-width:400px;top:20px}.f3{width:300px;left:auto;right:0;top:290px}}
+
+
+.who{margin-top:22px;background:var(--card);color:#fff;border-radius:30px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.28);display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center}
+.wph{width:110px;height:110px;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 50% 30%,#ffe7a0,var(--h) 55%,var(--h2));box-shadow:0 0 0 3px rgba(255,210,90,.35)}
+.wph img{width:100%;display:block;margin-top:6px}
+.wl{font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--h)}
+.wtx b{display:block;font-family:Unbounded;font-weight:900;font-size:20px;line-height:1.1;margin-top:6px;text-transform:uppercase}
+.wtx span{display:block;font-size:14px;color:#cfd0d3;font-weight:600;margin-top:6px}
+.wst{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.wst div{background:#1c1c21;border:1px solid #2c2c33;border-radius:16px;padding:12px 10px;text-align:center}
+.wst b{display:block;font-family:Unbounded;font-weight:900;font-size:24px;color:var(--h)}
+.wst span{display:block;font-size:11px;font-weight:700;color:#cfd0d3;margin-top:4px;line-height:1.25}
+.svc{grid-column:1/-1;display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);background:#fff;border-radius:18px;padding:14px 16px}
+.svc div{flex:1}.svc b{display:block;font-size:16px;font-weight:800}.svc span{display:block;font-size:12px;color:#55585e;font-weight:600;margin-top:2px}
+.svc em{font-style:normal;font-weight:900;font-size:13px;background:var(--ink);color:var(--h);padding:8px 12px;border-radius:10px}
+.shot-tip{display:flex;gap:10px;align-items:center;margin-top:14px;background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:16px;padding:10px 14px;font-size:13px;font-weight:700;color:#2b2d31}
+.shot-tip b{font-size:18px}
+@media (min-width:900px){
+ .who{grid-template-columns:170px 1fr;padding:30px;gap:24px}
+ .wph{width:170px;height:170px;border-radius:30px}
+ .wtx b{font-size:30px}.wtx span{font-size:17px}
+ .wst b{font-size:32px}.wst span{font-size:13px}
+ .shot-tip{max-width:560px;font-size:15px}
+}
+
+
+.ask{margin-top:12px;background:#fff;border-radius:24px;padding:18px 20px;box-shadow:0 14px 30px rgba(0,0,0,.08);position:relative;z-index:2}
+.ask b{display:block;font-size:17px;font-weight:800}.ask span{display:block;font-size:14px;line-height:1.45;color:#3d4046;font-weight:600;margin-top:6px}
+.ask a{display:inline-block;margin-top:10px;font-weight:800;font-size:14px;color:var(--ink);background:var(--h);padding:9px 14px;border-radius:999px;text-decoration:none}
+/* motion v2 */
+.in-1,.in-2,.in-3,.in-4,.in-5{opacity:0;transform:translateY(22px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
+.in-2{animation-delay:.12s}.in-3{animation-delay:.24s}.in-4{animation-delay:.36s}.in-5{animation-delay:.5s}
+@keyframes up{to{opacity:1;transform:none}}
+.stack .fc{opacity:0}
+.stack.go .fc{opacity:1;transition:opacity .8s ease}
+.stack.go .f2{transition-delay:.2s}.stack.go .f3{transition-delay:.4s}.stack.go .f4{transition-delay:.6s}
+.rv .pain,.rv .ck,.rv .cr,.rv .z,.rv .row,.rv .wst>div{opacity:0;transform:translateX(-14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.rv.in .pain,.rv.in .ck,.rv.in .cr,.rv.in .z,.rv.in .row,.rv.in .wst>div{opacity:1;transform:none}
+.card,.pain,.fol,.roz,.svc,.ask,.who{transition:transform .25s ease,box-shadow .25s ease}
+@media (hover:hover){.fol:hover,.roz:hover,.svc:hover,.ask:hover{transform:translateY(-3px)}.btn:hover{transform:translateY(-2px) scale(1.01)}}
+h1 span{background:linear-gradient(90deg,var(--ink) 0%,#5a4a12 40%,var(--ink) 80%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 5s linear infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.confetti{position:fixed;pointer-events:none;z-index:40;width:9px;height:14px;border-radius:2px;top:0;left:0}
+.gift{animation:wig 2.6s ease-in-out infinite,glow 2.6s ease-in-out infinite}
+@keyframes glow{0%,60%,100%{box-shadow:0 8px 18px rgba(160,120,0,.3)}70%{box-shadow:0 8px 30px rgba(255,190,40,.7)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.in-1,.in-2,.in-3,.in-4,.in-5,.stack .fc,.rv .pain,.rv .ck,.rv .cr,.rv .z,.rv .row,.rv .wst>div{opacity:1!important;transform:none!important}h1 span{color:var(--ink)}}
+
+.ai.big{grid-template-columns:1fr;gap:12px;margin:0 0 4px}
+.ai.big a{display:block;white-space:normal;text-align:left;color:var(--ink);border:0;border-radius:22px;padding:20px 22px;background:linear-gradient(180deg,#ffe08a 0%,var(--h) 45%,var(--h2) 100%);box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -3px 0 rgba(0,0,0,.12) inset,0 14px 34px rgba(255,200,60,.35)}
+.ai.big a b{display:block;font-family:Unbounded,sans-serif;font-weight:900;font-size:19px;text-transform:uppercase;line-height:1.1}
+.ai.big a small{display:block;font-size:14px;font-weight:700;opacity:.7;margin-top:5px}
+.ai.big a:active{transform:scale(.97)}
+.btn.sm{margin-top:14px;padding:12px 16px;gap:12px;background:#1f1f24;color:#fff;border:1px solid #34343b;box-shadow:none;animation:none}
+.btn.sm:after{display:none}
+.btn.sm .ic{width:40px;height:40px;border-radius:12px;background:#26262c}
+.btn.sm .ic svg{width:20px;height:20px}
+.btn.sm b{font-size:14px}
+.btn.sm small{font-size:13px;opacity:.65;margin-top:3px}
+.btn.sm.ok{background:#12301f;border-color:#2a7a4e}
+
+.ai.big a{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 18px 18px 24px;border-radius:24px;animation:pulse 2.4s ease-out infinite;transition:transform .15s ease}
+.ai.big a+a{animation-delay:1.2s}
+.ai.big a:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-18deg);animation:shine 3s ease-in-out infinite}
+.ai.big a+a:after{animation-delay:1.5s}
+.ai.big a span{position:absolute;left:24px;top:12px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.6}
+.ai.big a b{font-size:26px;line-height:1;margin-top:14px}
+.ai.big a i.go{flex:none;width:52px;height:52px;border-radius:16px;background:var(--ink);display:flex;align-items:center;justify-content:center;transition:transform .2s ease}
+.ai.big a i.go svg{width:26px;height:26px}
+.ai.big a:hover i.go{transform:translate(2px,-2px)}
+.ai.big a:active{transform:scale(.97)}
+
+.dock .ai.big.two{grid-template-columns:1fr 1fr;gap:10px;margin:0}
+.dock .ai.big.two a{padding:12px 12px 12px 18px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.35),0 1px 0 rgba(255,255,255,.7) inset,0 -3px 0 rgba(0,0,0,.12) inset}
+.dock .ai.big.two a b{margin-top:0;font-size:19px}
+.dock .ai.big.two a i.go{width:40px;height:40px;border-radius:12px}
+.dock .ai.big.two a i.go svg{width:20px;height:20px}
+
+/* typography pass */
+h1,h2,.lead,.sub,.s,.pt b,.pt em,.bub b,.bub p,.main,.ask span,.shot-tip span,.goal p,.fc small,.fc span,.zt,.cr,.ck span,.wph+div span,.fol span{text-wrap:balance}
+p,.bub p,.pt em{text-wrap:pretty}
+.goal b{font-size:clamp(34px,10vw,44px)}
+.goal p{flex:1;min-width:0}
+.chips{gap:10px;margin-top:18px}
+.chips span{font-size:15px;padding:11px 18px}
+@media (max-width:480px){.chips{display:grid;grid-template-columns:1fr 1fr}.chips span{text-align:center;padding:13px 8px;font-size:15px}}
+.btn.sm b{white-space:nowrap}
+.score .sh .v,.sh .v,.fc b{white-space:nowrap}
+.res{gap:14px}
+@media (max-width:430px){.res .ring{--s:76px}.sh .ring{--s:92px}.sh .v{font-size:26px}}
+.s{text-wrap:balance}
+
+.ring span{white-space:nowrap}
+@media (max-width:430px){.res{flex-direction:column;align-items:flex-start;gap:12px}.goal span{font-size:11px;letter-spacing:.8px}.fol span{font-size:13px}}
+
+.trust{margin-top:12px;font-size:14px;font-weight:700;color:#45484e;text-wrap:balance}
+.bands{margin-top:18px;display:grid;gap:10px}
+.band{display:flex;gap:16px;align-items:center;background:var(--card);color:#fff;border-radius:22px;padding:18px 20px;border-left:6px solid var(--h);box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.band.lo{border-color:var(--red)}.band.hi{border-color:var(--grn)}
+.band b{flex:none;width:132px;white-space:nowrap;font-family:Unbounded,sans-serif;font-weight:900;font-size:19px;text-transform:uppercase;line-height:1.1}
+.band.lo b{color:var(--red)}.band.mid b{color:var(--h)}.band.hi b{color:var(--grn)}
+.band p{font-size:15px;line-height:1.4;color:#e4e4e7;font-weight:600;text-wrap:pretty}
+.diff{margin-top:18px;display:grid;gap:10px}
+.diff>div{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:22px;padding:18px 20px;box-shadow:0 14px 30px rgba(0,0,0,.1)}
+.diff i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--h);color:var(--ink);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;font-family:Unbounded,sans-serif;font-size:15px}
+.diff p{font-size:16px;line-height:1.4;font-weight:600;color:#2b2d31;text-wrap:pretty}.diff b{font-weight:800;color:var(--ink)}
+.note{margin-top:12px;font-size:14px;font-weight:700;color:#45484e;text-wrap:balance}
+.faq{margin-top:18px;display:grid;gap:10px}
+.faq details{margin:0;background:#fff;border-radius:20px;padding:0;box-shadow:0 10px 24px rgba(0,0,0,.08);color:#2b2d31;font-size:16px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 20px;font-weight:800;color:var(--ink);position:relative;line-height:1.3;text-wrap:balance}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--h);display:flex;align-items:center;justify-content:center;font-weight:900}
+.faq details[open] summary:after{content:"−"}
+.faq details p{padding:0 20px 18px;line-height:1.45;font-weight:600;text-wrap:pretty}
+@media (max-width:430px){.band{flex-direction:column;align-items:flex-start;gap:6px}.band b{width:auto}}
+</style><script>
+(function(){var u=new URL(location.href),s=u.searchParams.get('s');if(s&&!u.searchParams.get('utm_source')){var med={dm:'direct_message',bio:'bio',pdf:'qr',reels:'reels',stories:'stories'}[s]||'link';u.searchParams.set('utm_source','instagram');u.searchParams.set('utm_medium',med);u.searchParams.set('utm_campaign','karta');u.searchParams.set('utm_content',s);u.searchParams.delete('s');history.replaceState(null,'',u.toString())}})();
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-P92X5YKVY9');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P92X5YKVY9"></script>
+</head><body>
+<div class="wrap">
+<div class="hd"><img src="img/knot.png" alt="">fedorov.growth<a href="https://www.instagram.com/fedorov.growth/" target="_blank" rel="noopener" data-ev="follow-top">Підписатися</a></div>
+
+<div class="hero" id="top">
+ <div class="hl">
+  <div class="gift"><i>🎁</i> Мій подарунок тобі</div>
+  <h1 class="in-2">Карта зростання <span>бізнесу</span></h1>
+  <p class="lead in-3">За 5&nbsp;хвилин ШІ порахує твій бал зі&nbsp;100, покаже, де бізнес втрачає клієнтів, і дасть план дій на 30&nbsp;днів.</p>
+  <div class="card hc in-4">
+   <div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div>
+   <div class="steps"><div class="s"><i>1</i>Тиснеш кнопку, промпт уже вставлений</div><div class="s"><i>2</i>Додаєш скриншот верху профілю</div><div class="s"><i>3</i>Відповідаєш на 5 питань і отримуєш&nbsp;карту</div></div>
+   <button class="btn cp sm" data-src="hero"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат порожній</small></span></button>
+  </div>
+  <div class="shot-tip in-5"><b>📱</b><span>Потрібен лише скриншот верху профілю, де видно шапку, актуальне і перші пости. Реклама не&nbsp;обовʼязкова.</span></div>
+  <div class="chips"><span>ChatGPT</span><span>Claude</span><span>або інший ШІ</span><span class="y">~5 хвилин</span></div>
+  <p class="trust">🔒 Без реєстрації у мене і без email. Скриншот бачить тільки твій ШІ.</p>
+ </div>
+ <div class="stack" aria-hidden="true">
+  <div class="fc f1"><div class="fl">Бал профілю</div><div class="frow"><div class="ring" style="--s:120px" data-v="50"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#2c2c33" stroke-width="9"/><circle class="arc" cx="50" cy="50" r="42" fill="none" stroke="#FFD25A" stroke-width="9" stroke-linecap="round"/></svg><div><b class="cnt" data-to="50">0</b><span>зі 100</span></div></div><div class="fz"><p>Шапка<i style="--w:60%"></i></p><p>Контент<i style="--w:60%"></i></p><p>Шлях до заявки<i class="g" style="--w:80%"></i></p><p>Репутація<i style="--w:50%"></i></p><p>Реклама<i class="r" style="--w:4%"></i></p></div></div></div>
+  <div class="fc f2"><div class="fl">Ти і конкуренти</div><p class="me2"><b>Ти</b><span>★ 4,3 · 12 відгуків</span></p><p><b>Barberia</b><span>★ 4,9 · 33</span></p><p><b>Mane's Club</b><span>★ 4,8 · 88</span></p></div>
+  <div class="fc f3"><div class="fl">План на 7 днів</div><p><i class="on"></i>Переписати шапку<em>15 хв</em></p><p><i class="on"></i>Прибрати вакансію<em>30 хв</em></p><p><i></i>QR на відгуки<em>30 хв</em></p></div>
+  <div class="fc f4"><span>Ціль через місяць</span><b>8 → 15</b><small>нових&nbsp;клієнтів на&nbsp;тиждень</small></div>
+ </div>
+</div>
+<section class="sec rv"><div class="two">
+ <div><span class="kick">Знайомо?</span><h2>Люди заходять і не пишуть</h2><p class="sub">Карта дивиться на твій бізнес очима клієнта і показує, що саме його зупиняє.</p></div>
+ <div><div class="pains"><div class="pain"><i class="px">✕</i><div class="pt"><b>Постиш,</b><em>а клієнтів не більшає</em></div><span class="pn">01</span></div><div class="pain"><i class="px">✕</i><div class="pt"><b>Не знаєш, чим</b><em><span class="nw">сусід-конкурент</span> кращий</em></div><span class="pn">02</span></div><div class="pain"><i class="px">✕</i><div class="pt"><b>Реклами немає</b><em>або вона просто їсть гроші</em></div><span class="pn">03</span></div></div>
+ <div class="turn"><b>Карта знаходить причину</b><p>Перевіряє твій профіль, Google Карти, відгуки і рекламу конкурентів. Дає конкретний план, а не загальні поради.</p></div></div>
+</div></section>
+
+<section class="sec rv"><span class="kick">Як це виглядає</span><h2>Три кроки</h2>
+ <div class="flow two">
+  <div class="row"><div class="st">1</div><div class="bub"><img src="img/ig.jpg" alt="Скриншот профілю" loading="lazy"><div class="pchip"><i>📋</i><span><small>Промпт</small><b>Карта зростання бізнесу</b></span></div></div></div>
+  <div>
+   <div class="row"><div class="st">2</div><div class="bub"><b>ШІ ставить 5 коротких питань</b><p>Що продаєш, хто клієнт, звідки приходять, чи є реклама, яка&nbsp;мета</p><div class="typing"><i></i><i></i><i></i></div></div></div>
+   <div class="row" style="margin-top:14px"><div class="st">3</div><div class="bub"><div class="res"><div class="ring" style="--s:96px" data-v="50"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#2c2c33" stroke-width="9"/><circle class="arc" cx="50" cy="50" r="42" fill="none" stroke="#FFD25A" stroke-width="9" stroke-linecap="round"/></svg><div><b class="cnt" data-to="50">0</b><span>зі 100</span></div></div><div><b>Карта готова</b><p>Бал, конкуренти, план на 7 і 30 днів, готові тексти</p></div></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec rv"><span class="kick">Приклад реального розбору</span><h2>Барбершоп, Одеса</h2><p class="sub">Так виглядає карта для справжнього бізнесу. Тисни на пункти плану, вони відмічаються.</p>
+ <div class="two">
+  <div>
+   <div class="card score"><div class="sh"><div class="ring" style="--s:110px" data-v="50"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#2c2c33" stroke-width="9"/><circle class="arc" cx="50" cy="50" r="42" fill="none" stroke="#FFD25A" stroke-width="9" stroke-linecap="round"/></svg><div><b class="cnt" data-to="50">0</b><span>зі 100</span></div></div><div><div class="t">Бал профілю</div><div class="v"><span class="cnt" data-to="50">0</span> зі 100</div></div></div>
+    <div class="z"><div class="zt">Шапка і пропозиція<em>6</em></div><div class="tr"><i data-w="60"></i></div></div>
+    <div class="z"><div class="zt">Контент<em>6</em></div><div class="tr"><i data-w="60"></i></div></div>
+    <div class="z"><div class="zt">Шлях до заявки<em class="hi">8</em></div><div class="tr"><i class="hi" data-w="80"></i></div></div>
+    <div class="z"><div class="zt">Репутація<em>5</em></div><div class="tr"><i data-w="50"></i></div></div>
+    <div class="z"><div class="zt">Реклама<em class="lo">0</em></div><div class="tr"><i class="lo" data-w="0"></i></div></div>
+   </div>
+   <div class="main"><span>Головне, що заважає</span>Перший закріплений пост про пошук барбера. Новий клієнт бачить вакансію, а не причину записатися.</div>
+  </div>
+  <div>
+   <div class="card comp">
+    <div class="cr me"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7z" fill="#ea4335"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg><div><b>Ти</b><small>12 відгуків на Google Картах</small></div><div class="rt">★ 4,3</div></div>
+    <div class="cr"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7z" fill="#ea4335"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg><div><b>Barberia</b><small>33 відгуки</small></div><div class="rt">★ 4,9</div></div>
+    <div class="cr"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7z" fill="#ea4335"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg><div><b>Mane's Club</b><small>88 відгуків</small></div><div class="rt">★ 4,8</div></div>
+   </div>
+   <div class="card plan">
+    <div class="ck"><i></i><span>Переписати шапку</span><em>15 хв</em></div>
+    <div class="ck"><i></i><span>Прибрати вакансію із закріплених</span><em>30 хв</em></div>
+    <div class="ck"><i></i><span>QR на відгуки в Google</span><em>30 хв</em></div>
+    <div class="ck"><i></i><span>3 відео «до і після»</span><em>60 хв</em></div>
+    <div class="ck"><i></i><span>Тестова реклама поруч</span><em>60 хв</em></div>
+   </div>
+   <div class="goal"><b>8 → 15</b><p><span>Ціль через місяць</span>нових&nbsp;клієнтів на&nbsp;тиждень</p></div>
+  </div>
+ </div>
+</section>
+
+
+<section class="sec rv"><span class="kick">Що означає бал</span><h2>Твій бал зі&nbsp;100</h2><p class="sub">Порівнюй бал із самим собою через 30&nbsp;днів, а не з іншими.</p>
+ <div class="bands">
+  <div class="band lo"><b>до 40</b><p>Профіль зараз не приводить клієнтів. Починай із семи днів із карти, там найбільший ефект.</p></div>
+  <div class="band mid"><b>40 до 70</b><p>База є, але клієнти просочуються. Виправ три найслабші зони, і бал піде вгору.</p></div>
+  <div class="band hi"><b>від 70</b><p>Профіль працює. Час дивитись на рекламу і конкурентів, щоб рости далі.</p></div>
+ </div>
+</section>
+
+<section class="sec rv"><span class="kick">Чим це відрізняється</span><h2>Не просто запит до&nbsp;ШІ</h2>
+ <div class="diff">
+  <div><i>1</i><p><b>Дивиться не лише профіль.</b> Перевіряє Google Карти, відгуки, сайт і згадки в мережі.</p></div>
+  <div><i>2</i><p><b>Порівнює з конкурентами.</b> Заглядає в бібліотеку реклами Meta і бере трьох найближчих у твоєму місті.</p></div>
+  <div><i>3</i><p><b>Дає готове, а не поради.</b> План на 7 і 30&nbsp;днів, опис профілю, ідеї рілсів і текст реклами.</p></div>
+ </div>
+ <p class="note">Якщо в твого ШІ немає пошуку, він попросить назвати конкурентів, решта працює так само.</p>
+</section>
+
+<section class="sec rv"><span class="kick">Питання</span><h2>Перед тим як почати</h2>
+ <div class="faq">
+  <details><summary>Потрібна підписка на ChatGPT чи Claude?</summary><p>Ні, достатньо звичайного акаунта. Якщо в ШІ немає пошуку, він попросить тебе назвати конкурентів.</p></details>
+  <details><summary>Хто бачить мій скриншот?</summary><p>Тільки твій ШІ. Промпт працює в твоєму чаті, до мене нічого не йде, поки ти сам не напишеш мені.</p></details>
+  <details><summary>Підходить, якщо в мене тільки онлайн?</summary><p>Так. Для інтернет-магазину чи експерта ШІ оцінює репутацію за відгуками на сайті, у телеграмі чи на маркетплейсі.</p></details>
+  <details><summary>Що робити з картою далі?</summary><p>Зроби сім днів із плану. Через 30 днів встав той самий промпт ще раз і порівняй бал. Хочеш обговорити, скинь мені бал у директ.</p></details>
+ </div>
+</section>
+
+<section class="final rv">
+ <div>
+  <span class="kick">Твоя черга</span><h2>Твоя карта за 5&nbsp;хвилин</h2>
+  <div class="who">
+   <div class="wph"><img src="img/author.webp" alt="Володимир Федоров" loading="lazy"></div>
+   <div class="wtx">
+    <div class="wl">Карту зробив</div>
+    <b>Володимир Федоров</b>
+    <span>Маркетолог, реклама і ШІ</span>
+   </div>
+   <div class="wst"><div><b class="cnt" data-to="9">0</b><span>років у маркетингу</span></div><div><b class="cnt" data-to="500" data-suf="+">0</b><span>проєктів</span></div><div><b class="cnt" data-to="30" data-suf="+">0</b><span>ШІ-агентів у роботі</span></div></div>
+  </div>
+ </div>
+ <div>
+  <div class="card"><div class="ai big"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><span>Відкрити в</span><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><span>Відкрити в</span><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div><button class="btn cp sm" data-src="final"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span><b>Скопіювати промпт</b><small>якщо чат порожній</small></span></button></div>
+  <a class="fol" href="https://www.instagram.com/fedorov.growth/" target="_blank" rel="noopener" data-ev="follow"><div><b>@fedorov.growth</b><span>щотижня нові інструменти для бізнесу</span></div><em>Підписатися</em></a>
+  <div class="ask"><b>Чекатиму на твій фідбек 🙌</b><span>Отримав карту? Скинь мені в директ свій бал або скрин, що ШІ знайшов. А через 30 днів повтори карту і порівняй бал. І буду вдячний за підписку, там далі ще більше корисного.</span><a href="https://ig.me/m/fedorov.growth" target="_blank" rel="noopener" data-ev="feedback">Написати в директ ↗</a></div>
+  <a class="pdf" href="karta-rostu-biznesu.pdf" target="_blank" data-ev="pdf">📄 Завантажити PDF з прикладом</a>
+  <details><summary>Не копіюється? Ось запасні варіанти</summary><a class="gd" href="https://docs.google.com/document/d/1f1nzrb40J2dR447kLqngpsiQiy5BRvG31sTEu9iVBhM/edit" target="_blank" rel="noopener" data-ev="gdoc">Відкрити промпт у Google Docs ↗</a><textarea id="t" readonly></textarea></details>
+ </div>
+</section>
+<footer>© fedorov.growth · Карта зростання бізнесу</footer>
+</div>
+<div class="dock" id="dock"><div class="ai big two"><a href="https://chatgpt.com/" data-ev="open-chatgpt"><b>ChatGPT</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a><a href="https://claude.ai/new" target="_blank" rel="noopener" data-ev="open-claude"><b>Claude</b><i class="go"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD25A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div></div>
+<div class="toast" id="o">✓ Скопійовано. Тепер встав у ШІ</div>
+<script>
+const P="Ти маркетолог з 9 роками практики в малому бізнесі: салони, магазини, кав'ярні, сервіси, експерти. Склади мені «Карту зростання бізнесу» за скриншотом мого інстаграму і моїми відповідями. Працюй однаково в будь-якому ШІ: та сама структура, та сама шкала.\n\nКРОК 1. Якщо в моєму повідомленні ще немає відповідей на 5 питань нижче, карту не починай, навіть якщо я пишу «зроби карту». Спершу коротко задай ці питання одним повідомленням, з прикладом відповіді біля кожного, і чекай. Якщо відповіді вже є, одразу переходь до карти.\n1. Що продаєш, як називається бізнес, у якому місті, який середній чек?\n2. Хто твій найкращий клієнт?\n3. Звідки зараз приходять клієнти і скільки нових на тиждень?\n4. Чи є реклама і скільки на неї йде на місяць?\n5. Яка мета на 3 місяці?\n\nКРОК 2. Перевір мій бізнес в інтернеті. Знайди за назвою бізнесу і містом з моїх відповідей (якщо їх не видно, візьми з профілю):\n- Google Карти: рейтинг, кількість відгуків, про що 3 останні негативні відгуки, чи відповідає власник. Якщо карти напряму не відкриваються, шукай «назва + місто + відгуки» і познач, звідки цифри.\n- Сайт, телеграм-канал, тікток, інші соцмережі: є чи немає, коли було останнє оновлення.\n- Акції і згадки в інтернеті за останні 3 місяці.\n- Бібліотека реклами Meta (facebook.com/ads/library): чи крутять рекламу зараз я і конкуренти, скільки активних оголошень, з якою пропозицією, як давно. Якщо відкрити не вдалося, дай пряме посилання на пошук за назвою кожного (https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=UA&q=НАЗВА) і скажи, на що там подивитися.\n- 3 найближчі конкуренти в моєму місті: рейтинг на картах, чим вони виграють у мене.\nЯкщо щось не знайшов, так і напиши, не вигадуй. Якщо пошук недоступний, скажи про це одним рядком і попроси мене назвати 2-3 конкурентів (нік або назва, місто) і при бажанні скинути їхні скриншоти. Таблицю конкурентів заповнюй тільки з того, що я дав, решту познач «потрібен пошук». Якщо в мене нема точки на карті (онлайн-бізнес), репутацію оцінюй за відгуками на сайті, у телеграмі чи на маркетплейсі, які я назву.\n\nКРОК 3. Склади карту строго в такому порядку.\n\nБАЛ ПРОФІЛЮ\nОціни 5 зон від 0 до 10: шапка і пропозиція, контент, шлях до заявки (директ, кнопки, посилання, актуальне), репутація (карти, відгуки, згадки), реклама. Одним рядком поясни кожну оцінку. Загальний бал рахуй тільки так: сума 5 оцінок × 2, і пиши у форматі «N зі 100».\n\nГОЛОВНЕ, ЩО ЗАВАЖАЄ\nОдне речення по-людськи, без докорів: конкретна деталь з мого профілю і що вона коштує бізнесу. Наприклад: «Перший закріплений пост про пошук майстра, тому новий клієнт бачить вакансію, а не причину записатися».\n\nТИ І КОНКУРЕНТИ\nКоротка таблиця: я і 3 конкуренти. Рейтинг і відгуки на картах, чи крутять рекламу і з якою пропозицією, сильна сторона кожного, що мені взяти собі.\n\n3 МІСЦЯ, ДЕ ТИ ВТРАЧАЄШ КЛІЄНТІВ\nТри найслабші зони. Для кожної коротко: проблема одним рядком, доказ (що бачу на скриншоті або знайшов в інтернеті), що зробити одним рядком.\n\nЩО ЗРОБИТИ ЗА 7 ДНІВ\n5 дій по порядку, кожна до години, з часом біля кожної.\n\nГОТОВІ ТЕКСТИ\n- Опис профілю до 150 знаків: що і для кого, чому до тебе, заклик.\n- Пропозиція для нових клієнтів: що, для кого, бонус, обмеження в часі. Якщо пропонуєш знижку, познач, що її розмір вирішує власник.\n- 3 ідеї рілсів: гачок першої секунди, що в кадрі, заклик у кінці.\n- Перший рекламний текст до 125 знаків і опис картинки до нього. Тільки текстом: без макета оголошення, без сайту і без посилання.\n\nПЛАН НА 30 ДНІВ\n4 тижні, по рядку на тиждень.\n\nГОЛОВНА ЦИФРА\nЯку одну цифру рахувати щотижня і якою вона має стати через місяць, від моїх нинішніх цифр. Якщо цифр немає, перший тиждень це замір, далі ціль від нього.\n\nПравила:\n- Карта завжди містить усі розділи з КРОКУ 3, навіть якщо зазвичай ти відповідаєш коротко.\n- Тільки факти зі скриншоту, моїх відповідей і того, що реально знайшов в інтернеті, з посиланням на джерело. Не вигадуй сайти, посилання, відгуки, імена, адреси, цифри. Цифри з профілю (підписники) не виноси на картки як головні показники, головні показники це гроші і клієнти. Якщо чогось не видно, напиши «зі скриншоту не видно».\n- Українською, коротко, без загальних порад на кшталт «публікуй регулярно». Кожна порада про мій бізнес.\n- Оформи гарно: якщо вмієш робити візуальні блоки (картки, віджети, артефакт, інтерактив), зроби карту так: картки з цифрами, шкали, таблиці, чекліст. Якщо ні, заголовки, таблиці і чекліст текстом. Не додавай чужих фото і макетів реклами.\n- Тон дружній, але серйозний: як досвідчений маркетолог, який хоче допомогти, а не критикує.\n- Після розділу ГОЛОВНА ЦИФРА додай один рядок: «Через 30 днів встав цей самий промпт із новим скриншотом і порівняй бал.»\n- В кінці додай блок «ЯКЩО ХОЧЕШ ОБГОВОРИТИ КАРТУ»: 3-4 рядки, які я за бажанням можу надіслати автору карти в директ @fedorov.growth: «Привіт, зробив Карту зростання бізнесу. Мій бал N зі 100. Ніша і місто: … Головне, що заважає: … Мета на 3 місяці: …». Без назви мого бізнесу. Надсилати чи ні, вирішую я.\n- Останнім рядком: «Карту склав промпт від @fedorov.growth.»";
+const q=new URLSearchParams(location.search);const SRC=q.get('s')||q.get('utm_content')||q.get('utm_source')||(document.referrer?'ref':'direct');
+function track(ev){try{gtag('event',ev,{source:SRC,event_category:'karta'})}catch(e){}}
+const t=document.getElementById('t');t.value=P;const o=document.getElementById('o');
+const CHECK='<path d="M5 12.5l4.5 4.5L19 7.5" stroke="#7ee2a8"/>';
+function ok(){document.querySelectorAll('.btn.cp').forEach(b=>{b.classList.add('ok');b.querySelector('b').textContent='Скопійовано';const s=b.querySelector('small');if(s)s.textContent='тепер встав у ШІ';b.querySelector('svg').innerHTML=CHECK});
+document.querySelectorAll('.ai').forEach(a=>a.classList.add('hl'));document.querySelectorAll('.s1').forEach(s=>s.classList.add('on'));
+o.classList.add('on');setTimeout(()=>o.classList.remove('on'),2800);try{navigator.vibrate&&navigator.vibrate(30)}catch(e){};track('copy_prompt')}
+function fb(){const d=t.parentElement;d.open=true;t.focus();t.select();t.setSelectionRange(0,P.length);try{if(document.execCommand('copy')){ok();return}}catch(e){}d.scrollIntoView({behavior:'smooth'})}
+document.querySelectorAll('.btn.cp').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(P);ok()}catch(e){fb()}}));
+document.querySelectorAll('[data-ev]').forEach(a=>a.addEventListener('click',()=>track(a.dataset.ev)));
+const AI={'open-chatgpt':'https://chatgpt.com/?q=','open-claude':'https://claude.ai/new?q='};
+document.querySelectorAll('[data-ev="open-chatgpt"],[data-ev="open-claude"]').forEach(a=>{a.href=AI[a.dataset.ev]+encodeURIComponent(P);a.addEventListener('click',()=>{try{navigator.clipboard.writeText(P).then(ok,()=>{})}catch(e){}})});
+document.querySelectorAll('.ck').forEach(c=>c.addEventListener('click',()=>c.classList.toggle('on')));
+const C=2*Math.PI*42;document.querySelectorAll('.ring').forEach(r=>{const a=r.querySelector('.arc');a.style.strokeDasharray=C;a.style.strokeDashoffset=C});
+function cnt(el){el.querySelectorAll('.cnt').forEach(c=>{if(c.dataset.done)return;c.dataset.done=1;const to=+c.dataset.to,t0=performance.now(),d=1500;(function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);c.textContent=Math.round(to*e)+(k>=1&&c.dataset.suf?c.dataset.suf:'');if(k<1)requestAnimationFrame(f)})(t0)})}
+function fire(el){cnt(el);el.querySelectorAll('.ring').forEach(r=>{r.querySelector('.arc').style.strokeDashoffset=C*(1-r.dataset.v/100)});el.querySelectorAll('.tr i').forEach(i=>i.style.width=i.dataset.w+'%')}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');fire(e.target);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));setTimeout(()=>fire(document.querySelector('.stack')),300);
+const hero=document.querySelector('.hero .card'),fin=document.querySelector('.final'),dock=document.getElementById('dock');let hv=true,fv=false;
+new IntersectionObserver(es=>es.forEach(e=>{if(e.target===hero)hv=e.isIntersecting;else fv=e.isIntersecting;dock.classList.toggle('on',!hv&&!fv)}),{threshold:0}).observe(hero);
+new IntersectionObserver(es=>es.forEach(e=>{fv=e.isIntersecting;dock.classList.toggle('on',!hv&&!fv)}),{threshold:0}).observe(fin);
+
+document.querySelectorAll('.rv').forEach(sec=>{let i=0;sec.querySelectorAll('.pain,.ck,.cr,.z,.row,.wst>div').forEach(e=>{e.style.transitionDelay=(0.08*i++)+'s'})});
+setTimeout(()=>document.querySelector('.stack').classList.add('go'),450);
+function confetti(x,y){const c=['#FFD25A','#ffbf2e','#0b0b0d','#7ee2a8','#fff'];for(let i=0;i<38;i++){const d=document.createElement('i');d.className='confetti';d.style.background=c[i%5];document.body.appendChild(d);const a=Math.random()*Math.PI*2,v=180+Math.random()*260;d.animate([{transform:`translate(${x}px,${y}px) rotate(0)`,opacity:1},{transform:`translate(${x+Math.cos(a)*v}px,${y+Math.sin(a)*v+260}px) rotate(${720*Math.random()}deg)`,opacity:0}],{duration:1100+Math.random()*600,easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish=()=>d.remove()}}
+document.querySelectorAll('.btn.cp').forEach(b=>b.addEventListener('click',e=>{const r=b.getBoundingClientRect();confetti(r.left+r.width/2,r.top+r.height/2)}));
+</script>
+</body></html>
