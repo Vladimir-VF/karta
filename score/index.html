@@ -1,0 +1,51 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Твій бал · Карта зростання бізнесу</title><meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#0a0a0b;color:#f4f4f6;font:500 17px/1.45 Inter,system-ui,sans-serif;display:flex;justify-content:center;padding:28px 18px}
+.w{max-width:440px;width:100%}h1{font:800 28px/1.15 Inter,system-ui,sans-serif;margin:0 0 8px}p{color:#b9b9c2;margin:0 0 18px}
+label{display:block;font-weight:700;margin:14px 0 6px}input,select{width:100%;padding:14px;border-radius:12px;border:1px solid #2c2c33;background:#15151a;color:#fff;font:600 18px Inter,system-ui,sans-serif}
+button,.cta{display:block;width:100%;margin-top:18px;padding:16px;border:0;border-radius:14px;background:#FFD25A;color:#0a0a0b;font:800 18px Inter,system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.res{display:none;margin-top:22px}.res.on{display:block}.res b{font-size:20px}.err{color:#ff8a8a;display:none;margin-top:8px}.offer{margin-top:26px;padding:18px;border:1px solid #2c2c33;border-radius:16px;background:#15151a}.offer b{font-size:20px}.offer small{display:block;margin-top:10px;color:#8b8b95}
+</style>
+<script>
+(function(){try{var u=new URLSearchParams(location.search);if(u.get('me')==='1')localStorage.setItem('karta_me','1');if(u.get('me')==='0')localStorage.removeItem('karta_me');if(localStorage.getItem('karta_me')==='1')window['ga-disable-G-P92X5YKVY9']=true}catch(e){}})();
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-P92X5YKVY9');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P92X5YKVY9"></script>
+</head><body><div class="w">
+<h1>Який бал показала твоя Карта?</h1>
+<p>Введи число зі 100 і нішу, і я покажу, з чого почати саме тобі. Email не потрібен.</p>
+<form id="f">
+<label for="s">Бал зі 100</label><input id="s" type="number" inputmode="numeric" min="0" max="100" required placeholder="наприклад 47">
+<label for="n">Ніша</label><select id="n" required><option value="">Обери</option><option>салон краси, б'юті</option><option>магазин, ecommerce</option><option>кав'ярня, ресторан</option><option>послуги, сервіс</option><option>експерт, консультант</option><option>онлайн-школа, курси</option><option>інше</option></select>
+<div class="err" id="e">Введи число від 0 до 100.</div>
+<button type="submit">Побачити, з чого почати</button>
+</form>
+<div class="res" id="r"><b id="rt"></b><p id="rp"></p>
+<a class="cta" id="c" href="https://ig.me/m/fedorov.growth" target="_blank" rel="noopener">Скинути бал мені в директ</a>
+<div class="offer" id="offer" hidden><b>Розбір твоєї Карти зі мною</b><p id="offerp"></p><a class="cta" id="pay" href="#" target="_blank" rel="noopener"></a><small id="offern"></small></div></div>
+</div>
+<script>
+const q=new URLSearchParams(location.search);/* ЕТАП 2: платний крок. Вимкнено, поки Володимир не підтвердить ціну, текст і оплату. */
+const OFFER={enabled:false,price:'__ЦІНА__',payUrl:'',slots:'',guarantee:''};
+const SRC=q.get('utm_content')||q.get('utm_source')||'direct';
+function track(ev,p){try{gtag('event',ev,Object.assign({source:SRC,event_category:'karta'},p||{}))}catch(e){}}
+track('view_score_page');
+const T={low:['До 40: профіль зараз не приводить клієнтів','Почни з 7-денного плану з Карти. Найбільше ти втрачаєш на шапці і шляху до заявки. Скинь мені бал у директ, і я скажу, яку одну зону виправити першою.'],
+mid:['40-70: база є, але клієнти втрачаються','Виправ три найслабші зони з Карти. Скинь мені бал у директ, і я скажу, з якої почав би.'],
+high:['70 і вище: профіль працює','Далі росте реклама і порівняння з конкурентами. Скинь мені бал у директ, поговоримо, що масштабувати.']};
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const s=+document.getElementById('s').value,n=document.getElementById('n').value;
+if(!(s>=0&&s<=100)||!n){document.getElementById('e').style.display='block';return}
+document.getElementById('e').style.display='none';const band=s<40?'low':s<=70?'mid':'high';
+track('score_submit',{score:s,band:band,niche:n});
+try{localStorage.setItem('karta_score',JSON.stringify({s:s,n:n,t:Date.now()}))}catch(_){}
+document.getElementById('rt').textContent=T[band][0];document.getElementById('rp').textContent=T[band][1];
+document.getElementById('f').style.display='none';
+if(OFFER.enabled&&OFFER.payUrl){const of=document.getElementById('offer');of.hidden=false;
+document.getElementById('offerp').textContent='30 хвилин зі мною: розберу твою Карту, назву три дії на цей тиждень і складу план на 30 днів під твій бізнес.';
+const pay=document.getElementById('pay');pay.href=OFFER.payUrl+(OFFER.payUrl.includes('?')?'&':'?')+'utm_source=karta&utm_medium=score&utm_content='+band;pay.textContent='Забрати розбір за '+OFFER.price;
+document.getElementById('offern').textContent=[OFFER.slots,OFFER.guarantee].filter(Boolean).join(' · ');
+track('offer_view',{band:band,score:s});pay.addEventListener('click',()=>track('cta_paid_click',{band:band,score:s,price:OFFER.price}))}
+document.getElementById('r').classList.add('on')});
+document.getElementById('c').addEventListener('click',()=>track('contact_click',{place:'score'}));
+</script></body></html>
