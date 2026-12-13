@@ -1,4 +1,5 @@
 <!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
 <title>Твій бал · Карта зростання бізнесу</title><meta name="robots" content="noindex">
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:#0a0a0b;color:#f4f4f6;font:500 17px/1.45 Inter,system-ui,sans-serif;display:flex;justify-content:center;padding:28px 18px}
@@ -13,6 +14,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P92X5YKVY9"></script>
 </head><body><div class="w">
+<a class="back" href="../" style="display:inline-block;margin-bottom:18px;color:#b9b9c2;font-weight:700;text-decoration:none">← Карта зростання бізнесу</a>
 <h1>Який бал показала твоя Карта?</h1>
 <p>Введи число зі 100 і нішу, і я покажу, з чого почати саме тобі. Email не потрібен.</p>
 <form id="f">
@@ -33,10 +35,10 @@ function track(ev,p){try{gtag('event',ev,Object.assign({source:SRC,event_categor
 track('view_score_page');
 const T={low:['До 40: профіль зараз не приводить клієнтів','Почни з 7-денного плану з Карти. Найбільше ти втрачаєш на шапці і шляху до заявки. Скинь мені бал у директ, і я скажу, яку одну зону виправити першою.'],
 mid:['40-70: база є, але клієнти втрачаються','Виправ три найслабші зони з Карти. Скинь мені бал у директ, і я скажу, з якої почав би.'],
-high:['70 і вище: профіль працює','Далі росте реклама і порівняння з конкурентами. Скинь мені бал у директ, поговоримо, що масштабувати.']};
+high:['Від 70: профіль працює','Далі росте реклама і порівняння з конкурентами. Скинь мені бал у директ, поговоримо, що масштабувати.']};
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const s=+document.getElementById('s').value,n=document.getElementById('n').value;
 if(!(s>=0&&s<=100)||!n){document.getElementById('e').style.display='block';return}
-document.getElementById('e').style.display='none';const band=s<40?'low':s<=70?'mid':'high';
+document.getElementById('e').style.display='none';const band=s<40?'low':s<70?'mid':'high';
 track('score_submit',{score:s,band:band,niche:n});
 try{localStorage.setItem('karta_score',JSON.stringify({s:s,n:n,t:Date.now()}))}catch(_){}
 document.getElementById('rt').textContent=T[band][0];document.getElementById('rp').textContent=T[band][1];
