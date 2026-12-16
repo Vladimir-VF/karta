@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vladimir-vf.github.io/karta/sitemap.xml
+Sitemap: https://fedorovgrowth.com/sitemap.xml
